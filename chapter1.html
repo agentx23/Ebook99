@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 1: Fluid Mechanics - Science eBOOK</title>
+    <meta name="description" content="Chapter 1: Fluid Mechanics - Study of fluids at rest and in motion">
+
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon.jpg>
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- MathJax for formulas -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <style>
+        /* Additional CSS for images and diagrams */
+        .example-image img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .image-caption {
+            font-size: 0.9em;
+            color: #666;
+            text-align: center;
+            margin-top: 8px;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .figure-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        
+        .applications-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .application-card {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+        
+        .application-card h3 {
+            margin-top: 0;
+            color: #2c3e50;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 10px;
+        }
+        
+        .application-card ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        
+        .formula {
+            margin: 20px 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 10px;
+            border-left: 5px solid #3498db;
+            overflow-x: auto;
+            text-align: center;
+            font-size: 1.1em;
+            line-height: 1.8;
+            max-width: 100%;
+            display: block;
+        }
+        
+        mjx-container[jax="CHTML"] {
+            display: inline-block !important;
+            max-width: 100% !important;
+            overflow-x: auto !important;
+            text-align: center;
+            margin: 10px auto !important;
+        }
+        
+        .table-container {
+            margin: 20px 0;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            background-color: #f8f9fa;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+        
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            overflow-x: auto;
+            display: block;
+        }
+        
+        .data-table th {
+            background: #3498db;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+        
+        .data-table td {
+            padding: 15px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .data-table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        .chapter-summary {
+            margin: 30px 0;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border: 1px solid #e9ecef;
+        }
+        
+        .figure {
+            margin: 20px 0;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            background-color: #f8f9fa;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+        
+        .figure-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #2c3e50;
+            font-size: 1.1em;
+        }
+        
+        .example-box {
+            margin: 20px 0;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            background-color: #f8f9fa;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+        
+        .image-placeholder {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border: 2px dashed #bdc3c7;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .image-placeholder-icon {
+            font-size: 3em;
+            margin-bottom: 15px;
+            color: #7f8c8d;
+        }
+        
+        .image-placeholder p {
+            color: #7f8c8d;
+            margin: 10px 0;
+        }
+        
+        @media (max-width: 768px) {
+            .applications-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .formula {
+                padding: 15px;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="back-to-home">← Home</a>
+                    <div class="chapter-title" id="currentChapter">Chapter 1: Fluid Mechanics</div>
+                </div>
+                <div class="header-right">
+                    <div class="streak-counter" id="streakCounter" title="Your reading streak">
+                        <span class="streak-icon">🔥</span>
+                        <span id="streakDays">0</span> day streak
+                    </div>
+                    <button class="offline-indicator" id="offlineStatus">
+                        <span class="status-dot"></span>
+                        Online
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Chapter Contents</h2>
+                <button class="close-sidebar" id="closeSidebar">×</button>
+            </div>
+
+            <div class="toc-list">
+                <div class="toc-part">
+                    <h3>FLUID MECHANICS</h3>
+                    <ul>
+                        <li><a href="#section1" class="toc-link active">1.1 Introduction to Fluid Mechanics</a></li>
+                        <li><a href="#section2" class="toc-link">1.2 What is a Fluid?</a></li>
+                        <li><a href="#section3" class="toc-link">1.3 Liquid and Gas</a></li>
+                        <li><a href="#section4" class="toc-link">1.4 Applications Areas</a></li>
+                        <li><a href="#section5" class="toc-link">1.5 Types of Fluid Flow</a></li>
+                        <li><a href="#section6" class="toc-link">1.6 Properties of Fluid</a></li>
+                    </ul>
+                </div>
+
+                <div class="quick-nav">
+                    <a href="index.html" class="btn-secondary">← Back to Home</a>
+                    <div class="chapter-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="chapterProgressFill"></div>
+                        </div>
+                        <span id="chapterProgressText">0% read</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Navigation Controls -->
+            <div class="navigation-controls">
+                <button class="nav-btn" id="prevChapter">← Previous Chapter</button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span class="menu-icon">📚</span> Contents
+                </button>
+                <button class="nav-btn" id="nextChapter">Next Chapter →</button>
+            </div>
+
+            <!-- Book Content -->
+            <div class="book-content" id="bookContent">
+                <!-- FLUID MECHANICS CONTENT -->
+                <section id="section1" class="content-section">
+                    <div class="chapter-header">
+                        <div class="chapter-number">Chapter 1</div>
+                        <h1 class="chapter-title-main">FLUID MECHANICS</h1>
+                    </div>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Fluid Mechanics Banner -->
+                        <img src="fluid-applications-banner.jpg" alt="Visual introduction to fluid mechanics showing various fluid phenomena" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/3498db/ecf0f1?text=Fluid+Mechanics+Introduction';"
+                             style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="image-caption">Figure 1.0: Introduction to fluid mechanics - the study of fluids at rest and in motion.</div>
+                    </div>
+
+                    <h2>1.1 Introduction to Fluid Mechanics</h2>
+                    <p>Mechanics is the oldest physical science that deal with both stationary and moving bodies under the influence of forces.</p>
+                    <p>The branch of mechanics that deals with bodies at rest is called <strong>statics</strong>, while the branch that deals with bodies in motion is called <strong>dynamics</strong>.</p>
+                    <p>The subcategory <strong>fluid mechanics</strong> is defined as the science that deals with the behavior of fluids at rest (fluid statics) or in motion (fluid dynamics), and the interaction of fluids with solids or other fluids at the
+                        boundaries.
+                    </p>
+                    <p>The study of fluids at rest is called <strong>fluid statics</strong>.</p>
+                    <p>The study of fluids in motion, where pressure forces are not considered, is called <strong>fluid kinematics</strong> and if the pressure forces are also considered for the fluids in motion, that branch of science is called <strong>fluid dynamics</strong>.</p>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Mechanics Branches Diagram -->
+                        <img src="mechanics-branches-diagram.jpg" alt="Diagram showing branches of mechanics: statics, dynamics, fluid mechanics" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/2c3e50/ecf0f1?text=Branches+of+Mechanics+Diagram';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 1.1: Relationship between different branches of mechanics including fluid statics and fluid dynamics.</div>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Subcategories of Fluid Mechanics:</strong>
+                        <ul>
+                            <li><strong>Hydrodynamics:</strong> Study of motion of fluids that are practically incompressible (such as liquids, especially water, and gases at low speeds)</li>
+                            <li><strong>Hydraulics:</strong> Subcategory of hydrodynamics that deals with liquid flows in pipes and open channels</li>
+                            <li><strong>Gas Dynamics:</strong> Deals with the flow of fluids that undergo significant density changes, such as the flow of gases through nozzles at high speeds</li>
+                            <li><strong>Aerodynamics:</strong> Deals with the flow of gases (especially air) over bodies such as aircraft, rockets, and automobiles at high or low speeds</li>
+                            <li><strong>Specialized Categories:</strong> Meteorology, oceanography, and hydrology deal with naturally occurring flows</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="section2" class="content-section">
+                    <h2>1.2 What is a Fluid?</h2>
+                    <div class="example-image">
+                        <!-- IMAGE: States of Matter -->
+                        <img src="states-of-matter.jpg" alt="Three states of matter: solid, liquid, and gas showing molecular arrangements" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/9b59b6/ecf0f1?text=States+of+Matter+Solid+Liquid+Gas';"
+                             style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="image-caption">Figure 1.2: Three primary phases of matter: solid, liquid, and gas. Liquids and gases are classified as fluids.</div>
+                    </div>
+                    
+                    <p>A substance exists in three primary phases: <strong>solid, liquid, and gas</strong>. A substance in the liquid or gas phase is referred to as a <strong>fluid</strong>.</p>
+                    <p>Distinction between a solid and a fluid is made on the basis of the substance's ability to resist an applied shear (or tangential) stress that tends to change its shape.</p>
+                    <p>A solid can resist an applied shear stress by deforming, whereas a fluid deforms continuously under the influence of shear stress, no matter how small.</p>
+                    <p>In solids stress is proportional to strain, but in fluids stress is proportional to strain rate.</p>
+                    <p>When a constant shear force is applied, a solid eventually stops deforming, at some fixed strain angle, whereas a fluid never stops deforming and approaches a certain rate of strain.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.3: Deformation under shear stress</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Shear Stress Deformation -->
+                            <img src="shear-stress-deformation.jpg" alt="Deformation of solid and fluid under shear stress showing difference in behavior" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/e74c3c/ecf0f1?text=Shear+Stress+Deformation+Diagram';"
+                                 style="width: 100%; border-radius: 4px; margin-bottom: 10px;">
+                            <p><em>Deformation of a rubber block placed between two parallel plates under the influence of a shear force. The shear stress shown is that on the rubber - an equal but opposite shear stress acts on the upper plate.</em></p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section3" class="content-section">
+                    <h2>1.3 Liquid and Gas</h2>
+                    <div class="example-image">
+                        <!-- IMAGE: Liquid vs Gas Properties -->
+                        <img src="liquid-gas-comparison.jpg" alt="Comparison of liquid and gas properties including volume, cohesive forces, and free surface" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/3498db/ecf0f1?text=Liquid+vs+Gas+Properties';"
+                             style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="image-caption">Figure 1.4: Visual comparison of liquid and gas characteristics in containers.</div>
+                    </div>
+                    
+                    <p>In a liquid, molecules can move relative to each other, but the volume remains relatively constant because of the strong cohesive forces between the molecules.</p>
+                    <p>As a result, a liquid takes the shape of the container it is in, and it forms a free surface in a larger container in a gravitational field.</p>
+                    <p>A gas, on the other hand, expands until it encounters the walls of the container and fills the entire available space.</p>
+                    <p>This is because the gas molecules are widely spaced, and the cohesive forces between them are very small. Unlike liquids, gases cannot form a free surface.</p>
+
+                    <div class="table-container">
+                        <div class="table-title">Table 1.1: Comparison: Liquid vs Gas</div>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Property</th>
+                                    <th>Liquid</th>
+                                    <th>Gas</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Volume</td>
+                                    <td>Relatively constant</td>
+                                    <td>Expands to fill container</td>
+                                </tr>
+                                <tr>
+                                    <td>Cohesive Forces</td>
+                                    <td>Strong</td>
+                                    <td>Very small</td>
+                                </tr>
+                                <tr>
+                                    <td>Free Surface</td>
+                                    <td>Forms free surface</td>
+                                    <td>No free surface</td>
+                                </tr>
+                                <tr>
+                                    <td>Molecular Spacing</td>
+                                    <td>Closely packed</td>
+                                    <td>Widely spaced</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+
+                <section id="section4" class="content-section">
+                    <h2>1.4 Applications Areas of Fluid Mechanics</h2>
+                    
+                    <div class="example-image">
+                        <!-- IMAGE: Fluid Mechanics Applications Banner -->
+                        <img src="fluid-applications-collage.jpg" alt="Various applications of fluid mechanics in engineering and science" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/2ecc71/ecf0f1?text=Fluid+Mechanics+Applications';"
+                             style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="image-caption">Figure 1.5: Wide-ranging applications of fluid mechanics across different engineering disciplines.</div>
+                    </div>
+                    
+                    <p>Mechanics of fluids is extremely important in many areas of engineering and science. The following applications are as follows:</p>
+
+                    <div class="applications-grid">
+                        <div class="application-card">
+                            <h3>Biomechanics</h3>
+                            <img src="biomechanics-applications.jpg" alt="Biomechanics applications: blood flow, airflow in lungs" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/300x150/3498db/ecf0f1?text=Biomechanics';"
+                                 style="width: 100%; border-radius: 4px; margin-bottom: 10px;">
+                            <ul>
+                                <li>Blood flow through arteries and veins</li>
+                                <li>Airflow in the lungs</li>
+                                <li>Flow of cerebral fluid</li>
+                            </ul>
+                        </div>
+
+                        <div class="application-card">
+                            <h3>Households</h3>
+                            <img src="household-applications.jpg" alt="Household fluid systems: plumbing, HVAC, appliances" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/300x150/e74c3c/ecf0f1?text=Household+Systems';"
+                                 style="width: 100%; border-radius: 4px; margin-bottom: 10px;">
+                            <ul>
+                                <li>Piping systems for cold water, natural gas, and sewage</li>
+                                <li>Piping and ducting network of heating and air conditioning systems</li>
+                                <li>Refrigerator, vacuum cleaner, dish washer, washing machine, water meter, natural gas meter, air conditioner, radiator, etc.</li>
+                            </ul>
+                        </div>
+
+                        <div class="application-card">
+                            <h3>Meteorology and Ocean Engineering</h3>
+                            <img src="meteorology-ocean-applications.jpg" alt="Meteorology and ocean engineering applications" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/300x150/2ecc71/ecf0f1?text=Meteorology+Ocean';"
+                                 style="width: 100%; border-radius: 4px; margin-bottom: 10px;">
+                            <ul>
+                                <li>Movements of air currents and water currents</li>
+                            </ul>
+                        </div>
+
+                        <div class="application-card">
+                            <h3>Mechanical Engineering</h3>
+                            <img src="mechanical-engineering-applications.jpg" alt="Mechanical engineering applications: pumps, turbines, aircraft" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/300x150/9b59b6/ecf0f1?text=Mechanical+Engineering';"
+                                 style="width: 100%; border-radius: 4px; margin-bottom: 10px;">
+                            <ul>
+                                <li>Design of pumps, turbines, air-conditioning equipment, pollution-control equipment, etc.</li>
+                                <li>Design and analysis of aircraft, boats, submarines, rockets, jet engines, wind turbines, biomedical devices, the cooling of electronic components, and the transportation of water, crude oil, and natural gas</li>
+                            </ul>
+                        </div>
+
+                        <div class="application-card">
+                            <h3>Civil Engineering</h3>
+                            <img src="civil-engineering-applications.jpg"Civil engineering applications: pipes, flood control, pollution" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/300x150/3498db/ecf0f1?text=Civil+Engineering';"
+                                 style="width: 100%; border-radius: 4px; margin-bottom: 10px;">
+                            <ul>
+                                <li>Transport of river sediments</li>
+                                <li>Pollution of air and water</li>
+                                <li>Design of piping systems</li>
+                                <li>Flood control systems</li>
+                            </ul>
+                        </div>
+
+                        <div class="application-card">
+                            <h3>Chemical Engineering</h3>
+                            <img src="chemical-engineering-applications.jpg"Chemical engineering applications: processing equipment" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/300x150/e74c3c/ecf0f1?text=Chemical+Engineering';"
+                                 style="width: 100%; border-radius: 4px; margin-bottom: 10px;">
+                            <ul>
+                                <li>Design of chemical processing equipment</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.6: Applications Examples</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Fluid Applications Collage -->
+                            <img src="fluid-applications-collage.jpg" alt="Collage of various fluid mechanics applications across different fields" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/2c3e50/ecf0f1?text=Fluid+Applications+Examples';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p><em>Examples of fluid mechanics applications across various engineering disciplines and everyday life.</em></p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section5" class="content-section">
+                    <h2>1.5 Types of Fluid Flow</h2>
+                    
+                    <div class="example-image">
+                        <!-- IMAGE: Types of Fluid Flow Banner -->
+                        <img src="fluid-flow-types-banner.jpg" alt="Different types of fluid flow: laminar, turbulent, steady, unsteady" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/9b59b6/ecf0f1?text=Types+of+Fluid+Flow';"
+                             style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="image-caption">Figure 1.7: Classification of different types of fluid flow based on various characteristics.</div>
+                    </div>
+
+                    <h3>1.5.1 Viscous versus Inviscid Regions of Flow</h3>
+                    <p>When two fluid layers move relative to each other, a friction force develops between them and the slower layer tries to slow down the faster layer.</p>
+                    <p>This internal resistance to flow is quantified by the fluid property <strong>viscosity</strong>, which is a measure of internal stickiness of the fluid.</p>
+                    <p>Viscosity is caused by cohesive forces between the molecules in liquids and by molecular collisions in gases.</p>
+                    <p>There is no fluid with zero viscosity, and thus all fluid flows involve viscous effects to some degree. Flows in which the frictional effects are significant are called <strong>viscous flows</strong>.</p>
+                    <p>However, in many flows of practical interest, there are regions (typically regions not close to solid surfaces) where viscous forces are negligibly small compared to inertial or pressure forces.</p>
+                    <p>Neglecting the viscous terms in such <strong>inviscid flow</strong> regions greatly simplifies the analysis without much loss in accuracy.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.8: Viscous vs Inviscid Flow</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Viscous vs Inviscid Flow -->
+                            <img src="viscous-inviscid-flow.jpg" alt="Diagram comparing viscous and inviscid flow regions in fluid motion" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/3498db/ecf0f1?text=Viscous+vs+Inviscid+Flow';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p><em>Diagram showing boundary layer development with viscous flow near surfaces and inviscid flow in the free stream.</em></p>
+                        </div>
+                    </div>
+
+                    <h3>1.5.2 Internal versus External Flow</h3>
+                    <div class="example-image">
+                        <!-- IMAGE: Internal vs External Flow -->
+                        <img src="internal-external-flow.jpg" alt="Comparison of internal flow (pipes) and external flow (over surfaces)" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/e74c3c/ecf0f1?text=Internal+vs+External+Flow';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 1.9: Internal flow through pipes vs external flow over surfaces like aircraft wings.</div>
+                    </div>
+                    
+                    <p>A fluid flow is classified as being internal or external, depending on whether the fluid is forced to flow in a continuous channel or over a surface.</p>
+                    <p>The flow of an unbounded fluid over a surface such as a plate, a wire, or a pipe is <strong>external flow</strong>.</p>
+                    <p>The flow in a pipe or duct is <strong>internal flow</strong> if the fluid is completely bounded by solid surfaces.</p>
+                    <p>Water flow in a pipe, for example, is internal flow, and airflow over a ball or over an exposed pipe during a windy day is external flow.</p>
+
+                    <h3>1.5.3 Compressible versus Incompressible Flow</h3>
+                    <p>A flow is classified as being compressible or incompressible, depending on the level of variation of density during flow.</p>
+                    <p>Incompressibility is an approximation, and a flow is said to be <strong>incompressible</strong> if the density remains nearly constant throughout.</p>
+                    <p>Therefore, the volume of every portion of fluid remains unchanged over the course of its motion when the flow (or the fluid) is incompressible.</p>
+                    <p>The densities of liquids are essentially constant, and thus the flow of liquids is typically incompressible. Therefore, liquids are usually referred to as <strong>incompressible substances</strong>.</p>
+                    <p>A pressure of 210 atm, for example, causes the density of liquid water at 1 atm to change by just 1 percent.</p>
+                    <p>Gases, on the other hand, are highly compressible. A pressure change of just 0.01 atm, for example, causes a change of 1 percent in the density of atmospheric air.</p>
+                    <p>Gas flows can often be approximated as incompressible if the density changes are under about 5 percent.</p>
+                    <p>The compressibility effects of air can be neglected at speeds under about 100 m/s.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.10: Compressible vs Incompressible Flow</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Compressible vs Incompressible -->
+                            <img src="compressible-incompressible.jpg" alt="Examples of compressible (gas) and incompressible (liquid) flow" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/2ecc71/ecf0f1?text=Compressible+vs+Incompressible';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p><em>Comparison showing how liquids (water) are typically incompressible while gases (air) are compressible, especially at high speeds.</em></p>
+                        </div>
+                    </div>
+
+                    <h3>1.5.4 Laminar versus Turbulent Flow</h3>
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.11: Flow Patterns - Laminar vs Turbulent</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Laminar vs Turbulent Flow -->
+                            <img src="laminar-turbulent-flow.jpg" alt="Visual comparison of laminar (smooth) and turbulent (chaotic) flow patterns" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/9b59b6/ecf0f1?text=Laminar+vs+Turbulent+Flow';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p><em>Smoke visualization showing laminar (smooth, orderly) flow transitioning to turbulent (chaotic, disordered) flow.</em></p>
+                        </div>
+                    </div>
+                    <p>Some flows are smooth and orderly while others are rather chaotic.</p>
+                    <p>The highly ordered fluid motion characterized by smooth layers of fluid is called <strong>laminar</strong>.</p>
+                    <p>The flow of high-viscosity fluids such as oils at low velocities is typically laminar.</p>
+                    <p>The highly disordered fluid motion that typically occurs at high velocities and is characterized by velocity fluctuations is called <strong>turbulent</strong>.</p>
+                    <p>The flow of low-viscosity fluids such as air at high velocities is typically turbulent.</p>
+                    <p>A flow that alternates between being laminar and turbulent is called <strong>transitional</strong>.</p>
+
+                    <h3>1.5.5 Natural (or Unforced) versus Forced Flow</h3>
+                    <p>A fluid flow is said to be natural or forced, depending on how the fluid motion is initiated.</p>
+                    <p>In <strong>forced flow</strong>, a fluid is forced to flow over a surface or in a pipe by external means such as a pump or a fan.</p>
+                    <p>In <strong>natural flows</strong>, any fluid motion is due to natural means such as the buoyancy effect, which manifests itself as the rise of the warmer (and thus lighter) fluid and the fall of cooler (and thus denser) fluid.</p>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Natural vs Forced Flow -->
+                        <img src="natural-forced-flow.jpg" alt="Examples of natural convection (heat transfer) and forced convection (fan/pump)" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/3498db/ecf0f1?text=Natural+vs+Forced+Flow';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 1.12: Natural convection due to temperature differences vs forced convection using pumps or fans.</div>
+                    </div>
+
+                    <h3>1.5.6 Steady and Unsteady Flow</h3>
+                    <p>The terms steady and uniform are used frequently in engineering, and thus it is important to have a clear understanding of their meanings.</p>
+                    <p>The term <strong>steady</strong> implies no change at a point with time.</p>
+                    <p>The opposite of steady is <strong>unsteady</strong>.</p>
+                    <p>The term <strong>uniform</strong> implies no change with location over a specified region.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.13: Steady vs Unsteady Flow</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Steady vs Unsteady Flow -->
+                            <img src="steady-unsteady-flow.jpg" alt="Visual examples of steady (constant) and unsteady (varying) flow patterns" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/e74c3c/ecf0f1?text=Steady+vs+Unsteady+Flow';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p><em>Comparison showing steady flow (like water from a tap at constant pressure) vs unsteady flow (like waves or pulsating flow).</em></p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section6" class="content-section">
+                    <h2>1.6 Properties of Fluid</h2>
+                    
+                    <div class="example-image">
+                        <!-- IMAGE: Fluid Properties Banner -->
+                        <img src="fluid-properties-banner.jpg"Key properties of fluids: density, viscosity, pressure, temperature" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/2ecc71/ecf0f1?text=Fluid+Properties';"
+                             style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="image-caption">Figure 1.14: Fundamental properties that characterize fluid behavior and flow characteristics.</div>
+                    </div>
+                    
+                    <p>Any characteristic of a system is called a <strong>property</strong>.</p>
+                    <p>Some familiar properties are pressure P, temperature T, volume V, and mass m.</p>
+                    <p>Other less familiar properties include viscosity, thermal conductivity, modulus of elasticity, thermal expansion coefficient, electric resistivity, and even velocity and elevation.</p>
+                    <p>Properties are considered to be either intensive or extensive.</p>
+                    <p><strong>Intensive properties</strong> are those that are independent of the mass of a system, such as temperature, pressure, and density.</p>
+                    <p><strong>Extensive properties</strong> are those whose values depend on the size or extent of the system. Total mass, total volume V, and total momentum are some examples of extensive properties.</p>
+                    <p>An easy way to determine whether a property is intensive or extensive is to divide the system into two equal parts with an imaginary partition.</p>
+                    <p>Each part will have the same value of intensive properties as the original system, but half the value of the extensive properties.</p>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Intensive vs Extensive Properties -->
+                        <img src="intensive-extensive-properties.jpg" alt="Visual explanation of intensive vs extensive properties with examples" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/9b59b6/ecf0f1?text=Intensive+vs+Extensive+Properties';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 1.15: Visual demonstration of intensive properties (same in both halves) vs extensive properties (halved when divided).</div>
+                    </div>
+
+                    <h3>1.6.1 Density or Mass Density (ρ)</h3>
+                    <p><strong>Density or mass density</strong> of a fluid is defined as the ratio of the mass of a fluid to its volume. Thus mass per unit volume of a fluid is called density. It is denoted the symbol ρ (rho). The unit of mass density in
+                        the SI unit is kg per cubic meter, i.e, kg/m³.</p>
+                    <p>The density of liquids may be considered as constant while that of gases changes with the variation of pressure and temperature.</p>
+                    <p>Mathematically mass density is written as:</p>
+                    <div class="formula">
+                        \[ \rho = \frac{\text{mass of fluid}}{\text{volume of fluid}} \]
+                    </div>
+                    <p>The density of water is 1 g/cm³ or 1000 kg/m³.</p>
+                    <p>The density of a substance, in general, depends on temperature and pressure.</p>
+                    <p>The density of most gases is proportional to pressure and inversely proportional to temperature.</p>
+                    <p>Liquids and solids, on the other hand, are essentially incompressible substances, and the variation of their density with pressure is usually negligible.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.16: Density of Common Fluids</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Density Comparison -->
+                            <img src="density-comparison.jpg" alt="Comparison of densities for different fluids: water, oil, mercury, air" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/3498db/ecf0f1?text=Density+Comparison';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p><em>Relative densities of common fluids showing how mercury is much denser than water, which is denser than oil, which is denser than air.</em></p>
+                        </div>
+                    </div>
+
+                    <h3>1.6.2 Specific Weight or Weight Density (γ)</h3>
+                    <p><strong>Specific weight or weight density</strong> of a fluid is the ratio between the weight of a fluid to its volume.</p>
+                    <p>Thus weight per unit volume of a fluid is called weight density and it is denoted by the symbol gamma γ.</p>
+                    <p>Mathematically expressed as:</p>
+                    <div class="formula">
+                        \[ \gamma = \frac{\text{weight of fluid}}{\text{volume of fluid}} = \rho g \]
+                    </div>
+                    <p>Where g is the acceleration due to gravity (9.81 m/s²).</p>
+
+                    <h3>1.6.3 Specific Volume</h3>
+                    <p><strong>Specific volume</strong> of a fluid is defined as the volume of a fluid occupied by a unit mass or volume per unit mass of a fluid is called specific volume.</p>
+                    <p>Mathematically, it is expressed as:</p>
+                    <div class="formula">
+                        \[ \text{Specific Volume} = \frac{\text{Volume of the fluid}}{\text{Mass of the fluid}} = \frac{1}{\rho} \]
+                    </div>
+                    <p>Thus specific volume is the reciprocal of mass density. It is expressed as m³/kg.</p>
+                    <p>It is commonly applied to gases.</p>
+
+                    <h3>1.6.4 Specific Gravity (SG)</h3>
+                    <p><strong>Specific gravity</strong> is defined as the ratio of the weight density (or density) of a fluid to the weight density (or density) of a standard fluid.</p>
+                    <p>For liquids, the standard fluid is taken water and for gases, the standard fluid is taken air. Specific gravity is also called relative density. It is dimensionless quantity and is denoted by the symbol SG.</p>
+                    <div class="formula">
+                        \[ \text{SG} = \frac{\text{Density of fluid}}{\text{Density of water}} \]
+                    </div>
+                    <p>If the specific gravity of a fluid is known, then the density of the fluid will be equal to specific gravity of fluid multiplied by the density of water. For example the specific gravity of mercury is 13.6, hence density of mercury
+                        = 13.6 × 1000 = 13600 kg/m³.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.17: Specific Gravity Illustration</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Specific Gravity Hydrometer -->
+                            <img src="specific-gravity-hydrometer.jpg" alt="Hydrometer measuring specific gravity of different fluids" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/e74c3c/ecf0f1?text=Specific+Gravity+Measurement';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p><em>Hydrometer demonstrating specific gravity by floating at different levels in fluids with different densities compared to water.</em></p>
+                        </div>
+                    </div>
+
+                    <h3>1.6.5 Viscosity</h3>
+                    <p><strong>Viscosity</strong> is defined as the property of a fluid which offers resistance to the movement of one layer of fluid over another adjacent layer of the fluid.</p>
+                    <p>When two layers of a fluid, a distance 'dy' apart move one over the other at different velocities say u and u+du as shown in Figure, the viscosity together with relative velocity causes a shear stress acting between the fluid layers:</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.18: Fluid Layers and Shear Stress</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Velocity Gradient Diagram -->
+                            <img src="velocity-gradient-diagram.jpg" alt="Diagram showing fluid layers with velocity gradient and shear stress" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/2ecc71/ecf0f1?text=Velocity+Gradient+Shear+Stress';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p><em>Diagram illustrating Newton's law of viscosity showing velocity gradient between fluid layers and resulting shear stress.</em></p>
+                        </div>
+                    </div>
+
+                    <p>The top layer causes a shear stress on the adjacent lower layer while the lower layer causes a shear stress on the adjacent top layer.</p>
+                    <p>This shear stress is proportional to the rate of change of velocity with respect to y. It is denoted by a symbol called τ (Tau).</p>
+                    <p>Mathematically,</p>
+                    <div class="formula">
+                        \[ \tau = \mu \frac{du}{dy} \]
+                    </div>
+                    <p>Where μ (called mu) is the constant of proportionality and is known as the coefficient of dynamic viscosity or only viscosity.</p>
+                    <p>du/dy represents the rate of shear strain or rate of shear deformation or velocity gradient.</p>
+                    <p>From the equation,</p>
+                    <div class="formula">
+                        \[ \mu = \frac{\tau}{du/dy} \]
+                    </div>
+                    <p>Thus viscosity is also defined as the shear stress required to produce unit rate of shear strain.</p>
+
+                    <h4>Unit of Viscosity</h4>
+                    <p>The unit of viscosity is obtained by putting the dimension of the quantities in equation:</p>
+                    <div class="formula">
+                        \[ \mu = \frac{\text{Force/Area}}{\text{Velocity/Length}} = \frac{N/m²}{m/s·m} = N·s/m² \]
+                    </div>
+                    <p>The SI unit of viscosity is Newton-second per meter squared (N·s/m²) or Pascal-second (Pa·s).</p>
+
+                    <h4>Kinematic Viscosity</h4>
+                    <p>It is defined as the ratio between the dynamic viscosity and density of fluid. It is denoted by the Greek symbol ν (called 'nu'). Thus, mathematically,</p>
+                    <div class="formula">
+                        \[ \nu = \frac{\mu}{\rho} \]
+                    </div>
+                    <p>The SI unit of kinematic viscosity is m²/s.</p>
+
+                    <h4>Newton's Law of Viscosity</h4>
+                    <p>It states that the shear stress (τ) on a fluid element layer is directly proportional to the rate of shear strain. The constant of proportionality is called the coefficient of viscosity.</p>
+                    <p>Fluids which obey the above relation are known as <strong>Newtonian fluids</strong> and the fluids which do not obey the above relation are called <strong>Non-newtonian fluids</strong>.</p>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Newtonian vs Non-Newtonian -->
+                        <img src="newtonian-nonnewtonian.jpg" alt="Comparison of Newtonian and Non-Newtonian fluid behavior" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/9b59b6/ecf0f1?text=Newtonian+vs+Non-Newtonian';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 1.19: Newtonian fluids (like water) vs Non-Newtonian fluids (like ketchup, oobleck) showing different viscosity behaviors.</div>
+                    </div>
+
+                    <h4>Variation of Viscosity with Temperature</h4>
+                    <p>Temperature affects the viscosity.</p>
+                    <p>The viscosity of liquids decreases with the increase of temperature while the viscosity of gases increases with increase of temperature. This is due to the fact that the viscous forces in a fluid are due to cohesive forces and molecular
+                        momentum transfer.</p>
+                    <p>In liquids the cohesive forces predominates the molecular momentum transfer due to closely packed molecules and with the increase in temperature, the cohesive forces decrease with the result of decreasing viscosity.</p>
+                    <p>But in the case of gases the cohesive force are small and molecular momentum transfer predominates. With the increase in temperature, molecular momentum transfer increases and hence viscosity increases. The relation between viscosity
+                        and temperature for liquids and gases are:</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.20: Viscosity vs Temperature</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Viscosity-Temperature Graph -->
+                            <img src="viscosity-temperature-graph.jpg" alt="Graph showing viscosity vs temperature for liquids and gases" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/3498db/ecf0f1?text=Viscosity+vs+Temperature';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p><em>Graph showing how viscosity decreases with temperature for liquids but increases with temperature for gases.</em></p>
+                        </div>
+                    </div>
+
+                    <h3>1.6.6 Compressibility and Bulk Modulus</h3>
+                    <p><strong>Compressibility</strong> is the reciprocal of the bulk modulus of elasticity, K which is defined as the ratio of compressive stress to volumetric strain.</p>
+                    <p>Consider a cylinder fitted with a piston as shown in the Fig.</p>
+                    <p>Let V = Volume of a gas enclosed in the cylinder</p>
+                    <p>p = Pressure of gas when volume is V</p>
+                    <p>Let the pressure be increased to p + dp, the volume of gas decreases from V to V - dV.</p>
+                    <p>Then increase in pressure = dp</p>
+                    <p>Decrease in volume = dV</p>
+                    <p>Volumetric strain = -dV/V</p>
+                    <p>Negative sign means the volume decreases with increase of pressure.</p>
+                    <p>Bulk Modulus K = Increase of Pressure / Volumetric Strain = dp / (-dV/V) = -V(dp/dV)</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 1.21: Bulk Modulus Experiment</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Bulk Modulus Setup -->
+                            <img src="bulk-modulus-experiment.jpg" alt="Experimental setup for measuring bulk modulus using piston-cylinder" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/e74c3c/ecf0f1?text=Bulk+Modulus+Experiment';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p><em>Piston-cylinder setup demonstrating compressibility and bulk modulus measurement for fluids.</em></p>
+                        </div>
+                    </div>
+
+                    <div class="chapter-summary">
+                        <h3>Chapter 1 Summary</h3>
+                        <div class="example-image">
+                            
+                            
+                                 
+                        </div>
+                        <p>This chapter covered the fundamental principles of fluid mechanics:</p>
+                        <ul>
+                            <li>Definition and properties of fluids</li>
+                            <li>Difference between liquids and gases</li>
+                            <li>Different types of fluid flow (laminar/turbulent, steady/unsteady, etc.)</li>
+                            <li>Fluid properties: density, specific weight, viscosity, compressibility</li>
+                            <li>Applications in various engineering fields</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Chapter Navigation -->
+                <div class="chapter-navigation">
+                    <div class="nav-info">
+                        <span>Chapter 1 of 3</span>
+                        <span id="currentSection">Section 1</span>
+                    </div>
+                    <div class="nav-buttons">
+                        <a href="index.html" class="btn-secondary">← Back to Home</a>
+                        <button class="btn-primary" id="markComplete">✓ Mark Chapter Complete</button>
+                        <a href="chapter2.html" class="btn-primary">Next Chapter →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page Navigation -->
+            <div class="page-nav">
+                <div class="page-info">
+                    Section <span id="currentSectionNumber">1</span> of <span id="totalSections">6</span>
+                </div>
+                <div class="page-buttons">
+                    <button class="page-btn" id="prevSection">← Prev</button>
+                    <button class="page-btn" id="nextSection">Next →</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <span id="lastRead">Reading Chapter 1</span>
+                </div>
+                <div class="footer-center">
+                    <button class="theme-toggle" id="themeToggle">🌙 Dark Mode</button>
+                </div>
+                <div class="footer-right">
+                    <span id="currentTime">Loading...</span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Progress Toast -->
+        <div class="progress-toast" id="progressToast">
+            <span id="toastMessage">Progress saved</span>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+
+</html>

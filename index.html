@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Scientia Compendium - Interactive Learning</title>
+    <meta name="description" content="Interactive Science eBOOK for Senior High School">
+
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/jpeg href="icon.jpg">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <div class="book-title">Scientia Compendium</div>
+                    <div class="chapter-title">Table of Contents</div>
+                </div>
+                <div class="header-right">
+                    <div class="streak-counter" id="streakCounter" title="Your reading streak">
+                        <span class="streak-icon">🔥</span>
+                        <span id="streakDays">0</span> day streak
+                    </div>
+                    <button class="offline-indicator" id="offlineStatus">
+                        <span class="status-dot"></span>
+                        Online
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content toc-page">
+            <div class="welcome-section">
+                <h1>Welcome to Scientia Compendium</h1>
+                <p class="subtitle">Interactive learning for Senior High School Physics, Earth Science & Chemistry</p>
+
+                <div class="quick-stats">
+                    <div class="stat-card">
+                        <span class="stat-number" id="totalChapters">3</span>
+                        <span class="stat-label">Chapters</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" id="pagesRead">0</span>
+                        <span class="stat-label">Pages Read</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-number" id="readingTime">0</span>
+                        <span class="stat-label">Minutes</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Chapter Cards -->
+            <div class="chapter-cards">
+                <a href="chapter1.html" class="chapter-card">
+                    <div class="chapter-card-header">
+                        <span class="chapter-number">Physics</span>
+                        <span class="progress-badge" id="chap1Progress">0%</span>
+                    </div>
+                    <h3>FLUID MECHANICS</h3>
+                    <p>Study of fluids at rest and in motion, viscosity, flow types, and applications.</p>
+                    <div class="chapter-meta">
+                        <span>6 Sections</span>
+                        <span>•</span>
+                        <span>Last read: <span id="chap1LastRead">Never</span></span>
+                    </div>
+                </a>
+
+                <a href="chapter2.html" class="chapter-card">
+                    <div class="chapter-card-header">
+                        <span class="chapter-number">Chemistry</span>
+                        <span class="progress-badge" id="chap2Progress">0%</span>
+                    </div>
+                    <h3> Chemical Reactions and Bonding </h3>
+                    <p>Percent Yield and Theoretical Yield,Chemical Bonds and Polarity, Molecular Geometry, and Practical Applications.</p>
+                    <div class="chapter-meta">
+                        <span>5 Sections</span>
+                        <span>•</span>
+                        <span>Last read: <span id="chap2LastRead">Never</span></span>
+                    </div>
+                </a>
+
+                <a href="chapter3.html" class="chapter-card">
+                    <div class="chapter-card-header">
+                        <span class="chapter-number">Earth And Life science </span>
+                        <span class="progress-badge" id="chap3Progress">0%</span>
+                    </div>
+                    <h3>EARTH SCIENCE: PLATE TECTONICS</h3>
+                    <p>Continental drift, plate boundaries, geological dating, and time scale.</p>
+                    <div class="chapter-meta">
+                        <span>4 Sections</span>
+                        <span>•</span>
+                        <span>Last read: <span id="chap3LastRead">Never</span></span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Quiz Card -->
+            <div class="quiz-card-section">
+                <div class="quiz-card">
+                    <div class="quiz-card-header">
+                        <span class="quiz-icon">📝</span>
+                        <h3>Test Your Knowledge</h3>
+                    </div>
+                    <p>Take interactive quizzes to reinforce your learning from all three subjects.</p>
+                    <div class="quiz-details">
+                        <div class="quiz-detail">
+                            <span class="detail-icon">🌍</span>
+                            <span>15 Earth Science Questions</span>
+                        </div>
+                        <div class="quiz-detail">
+                            <span class="detail-icon">⚛️</span>
+                            <span>15 Physics Questions</span>
+                        </div>
+                        <div class="quiz-detail">
+                            <span class="detail-icon">🧪</span>
+                            <span>15 Chemistry Questions</span>
+                        </div>
+                    </div>
+                    <a href="quizzes.html" class="quiz-button">Start Quizzes →</a>
+                </div>
+            </div>
+
+            <!-- Quick Actions -->
+            <div class="quick-actions">
+                <button class="btn-primary" id="continueReading">
+                    <span>▶ Continue Reading</span>
+                </button>
+                <button class="btn-secondary" id="clearProgress">
+                    <span>🗑️ Clear Progress</span>
+                </button>
+                <button class="btn-primary" id="installBtn">
+                    <span>📱 Install App</span>
+                </button>
+            </div>
+
+            <!-- Reading Stats -->
+            <div class="reading-stats-card">
+                <h3>Your Reading Statistics</h3>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-label">Current Streak</div>
+                        <div class="stat-value" id="currentStreak">0 days</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Total Reading</div>
+                        <div class="stat-value" id="totalReading">0 min</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Completion</div>
+                        <div class="stat-value" id="totalCompletion">0%</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Last Active</div>
+                        <div class="stat-value" id="lastActive">Never</div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <span id="lastRead">Ready to learn!</span>
+                </div>
+                <div class="footer-center">
+                    <button class="theme-toggle" id="themeToggle">🌙 Dark Mode</button>
+                </div>
+                <div class="footer-right">
+                    <span id="currentTime">Loading...</span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Offline Notification -->
+        <div class="offline-notification" id="offlineNotification">
+            ⚠️ You are currently offline. Content is available from cache.
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+
+    <!-- Service Worker Registration -->
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('sw.js')
+                    .then(registration => {
+                        console.log('ServiceWorker registered:', registration);
+                    })
+                    .catch(error => {
+                        console.log('ServiceWorker registration failed:', error);
+                    });
+            });
+        }
+    </script>
+</body>
+
+</html>

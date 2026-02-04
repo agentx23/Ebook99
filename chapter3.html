@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 3: Plate Tectonics - Science eBOOK</title>
+    <meta name="description" content="Chapter 3: Earth Science - Plate tectonics, continental drift, and geological dating">
+
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon.jpg">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="back-to-home">← Home</a>
+                    <div class="chapter-title" id="currentChapter">Chapter 3: Plate Tectonics</div>
+                </div>
+                <div class="header-right">
+                    <div class="streak-counter" id="streakCounter" title="Your reading streak">
+                        <span class="streak-icon">🔥</span>
+                        <span id="streakDays">0</span> day streak
+                    </div>
+                    <button class="offline-indicator" id="offlineStatus">
+                        <span class="status-dot"></span>
+                        Online
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Chapter Contents</h2>
+                <button class="close-sidebar" id="closeSidebar">×</button>
+            </div>
+
+            <div class="toc-list">
+                <div class="toc-part">
+                    <h3>EARTH SCIENCE: PLATE TECTONICS</h3>
+                    <ul>
+                        <li><a href="#section1" class="toc-link active">3.1 Continental Drift</a></li>
+                        <li><a href="#section2" class="toc-link">3.2 Plate Boundaries</a></li>
+                        <li><a href="#section3" class="toc-link">3.3 Relative & Absolute Dating</a></li>
+                        <li><a href="#section4" class="toc-link">3.4 Geological Time Scale</a></li>
+                    </ul>
+                </div>
+
+                <div class="quick-nav">
+                    <a href="index.html" class="btn-secondary">← Back to Home</a>
+                    <div class="chapter-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="chapterProgressFill"></div>
+                        </div>
+                        <span id="chapterProgressText">0% read</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Navigation Controls -->
+            <div class="navigation-controls">
+                <button class="nav-btn" id="prevChapter">← Previous Chapter</button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span class="menu-icon">📚</span> Contents
+                </button>
+                <button class="nav-btn" id="nextChapter">Next Chapter →</button>
+            </div>
+
+            <!-- Book Content -->
+            <div class="book-content" id="bookContent">
+                <!-- PLATE TECTONICS CONTENT -->
+                <section id="section1" class="content-section">
+                    <div class="chapter-header">
+                        <div class="chapter-number">Chapter 3</div>
+                        <h1 class="chapter-title-main">EARTH SCIENCE: PLATE TECTONICS</h1>
+                    </div>
+
+                    <h2>3.1 Continental Drift</h2>
+                    <p>When Wegener was recuperating in a military hospital from an injury suffered as a German soldier during World War I, he developed an idea that had intrigued him for years. Wegener kept on thinking about the remarkable fit of the coastlines
+                        of South America and Africa. During his long time to recover from his injury, Wegener was able to develop his ideas into the "Theory of Continental Drift". In 1915, Wegener published a book titled <em>Die Entstehung der Kontinente und Ozeane</em>                        (The Origin of the Continents and Oceans) explaining his theory that the continental landmasses were "drifting" across the Earth, sometimes plowing through oceans and into each other. He called this movement continental drift.
+                        Alfred Wegener's original name for his proposed, ancient continent was "Urkontinent" - <em>ur</em> meaning "first or original," and <em>kontinent</em> meaning "continent" in Wegener's native language, German.</p>
+
+                    <p>Wegener was convinced that all of Earth's continents were once part of an enormous, single landmass called <strong>Pangaea</strong>.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.1: Pangaea Supercontinent</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="pangaea.jpg" alt="Pangaea reconstruction showing all continents joined together 240 million years ago">
+                                <div class="image-caption">Figure 3.1: Reconstruction of the Pangaea supercontinent showing how all modern continents were once joined together approximately 240 million years ago.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">🖼️</div>
+                                <p><strong>[IMAGE REQUIRED: Pangaea reconstruction]</strong></p>
+                                <p>Please add an image showing the Pangaea supercontinent reconstruction with all continents connected.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <p>Pangaea existed about 240 million years ago. By about 200 million years ago, this supercontinent began breaking up. Over millions of years, Pangaea separated into pieces that moved away from one another. These pieces slowly assumed
+                        their positions as the continent we recognize today. Today, scientists think that several supercontinents like Pangaea have formed and broken up over the course of the Earth's lifespan. You have learned from your 10th Grade that
+                        the Pangaea was divided into two supercontinents called <strong>Gondwana</strong> and <strong>Laurasia</strong>.</p>
+
+                    <p>The way some continents fit together like puzzle pieces inspired the theory of continental drift. It also explained why look-alike animal and plant fossils, and similar rock formations, are found on different continents. Further discussion
+                        about evidence will be discussed on the next lesson.</p>
+
+                    <p>Geologists soundly denounced Wegener's theory of continental drift after he published the details in a 1915 book called "The Origin of Continents and Oceans." Scientists did not accept Wegener's theory of continental drift. One of
+                        the elements lacking in the theory was the mechanism for how it works: why did the continents drift and what patterns did they follow? Wegener suggested that perhaps the rotation of the Earth caused the continents to shift towards
+                        and apart from each other. Which is not the reason why continents drift.</p>
+
+                    <p>Today, we know that the continents rest on massive slabs of rock called <strong>tectonic plates</strong>. The plates are always moving and interacting in a process called <strong>plate tectonics</strong>.</p>
+                </section>
+
+                <section id="section2" class="content-section">
+                    <h2>3.2 Plate Boundaries</h2>
+
+                    <h3>3.2.1 Divergent Plate Boundaries</h3>
+                    <p><strong>Divergent plate boundaries</strong> are locations where plates are moving away from one another. This occurs above rising convection currents. The rising current pushes up on the bottom of the lithosphere, lifting it and flowing
+                        laterally beneath it. This lateral flow causes the plate material above to be dragged along in the direction of flow. At the crest of the uplift, the overlying plate is stretched thin, breaks and pulls apart. There are two types
+                        of Divergent Boundaries: (1) Oceanic Divergent Boundary; and (2) Continental Divergent Boundary.</p>
+
+                    <h4>Oceanic Divergent Boundary</h4>
+                    <p>The Mid-Atlantic Ridge is a classic example of this type of plate boundary. The Ridge is a high area compared to the surrounding seafloor because of the lift from the convection current below it.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.2: Mid-Atlantic Ridge</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="Mid-Atlantic-Ridge.jpg" alt="Mid-Atlantic Ridge showing seafloor spreading and ridge formation">
+                                <div class="image-caption">Figure 3.2: The Mid-Atlantic Ridge, showing seafloor spreading where tectonic plates are moving apart, creating new oceanic crust.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">🌊</div>
+                                <p><strong>[IMAGE REQUIRED: Mid-Atlantic Ridge]</strong></p>
+                                <p>Please add an image showing the Mid-Atlantic Ridge formation with seafloor spreading.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <h4>Continental Divergent Boundary</h4>
+                    <p>The East Africa Rift Valley is a classic example of this type of plate boundary. The East Africa Rift is in an early stage of development. The plate has not been completely rifted, and the rift valley is still above sea level but occupied
+                        by lakes at several locations. The Red Sea is an example of a more completely developed rift. There the plates have fully separated, and the central rift valley has dropped below sea level.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.3: East Africa Rift Valley</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="east africa rift.jpg" alt="East Africa Rift Valley showing continental rifting process">
+                                <div class="image-caption">Figure 3.3: The East Africa Rift Valley, showing the early stages of continental rifting where the African plate is splitting apart.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">🏔️</div>
+                                <p><strong>[IMAGE REQUIRED: East Africa Rift Valley]</strong></p>
+                                <p>Please add an image showing the East Africa Rift Valley formation process.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <h3>3.2.2 Convergent Plate Boundaries</h3>
+                    <p><strong>Convergent Plate Boundaries</strong> are locations where lithospheric plates are moving towards one another. The plate collisions that occur in these areas can produce earthquakes, volcanic activity, and crustal deformation.
+                        There are three types of Convergent Plate Boundaries: (1) Continent-Continent Convergent Plate Boundary; (2) Continent-Oceanic Convergent Plate Boundary; and (3) Oceanic-Oceanic Plate Boundary.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.4: Types of Convergent Boundaries</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="convergent-boundaries.jpg" alt="Diagram showing three types of convergent plate boundaries">
+                                <div class="image-caption">Figure 3.4: Diagram showing the three types of convergent boundaries: continental-continental, continental-oceanic, and oceanic-oceanic.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">⚡</div>
+                                <p><strong>[IMAGE REQUIRED: Convergent Boundaries Diagram]</strong></p>
+                                <p>Please add a diagram showing the three types of convergent boundaries with labels.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <h4>Continental-Continental Convergent Plate Boundary</h4>
+                    <p>These boundaries encompass a thick mess of folded, piled-up crust. This compression results in massive mountain belts. Example: Indian Plate drives into the Eurasian Plate resulting to the greatest mountains in the world, the Himalayas.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.5: Himalayan Mountain Formation</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="himalayan-formation.jpg" alt="Himalayan mountain formation process from continental collision">
+                                <div class="image-caption">Figure 3.5: The Himalayan mountain formation process showing how the collision between the Indian and Eurasian plates created the world's highest mountains.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">🏔️</div>
+                                <p><strong>[IMAGE REQUIRED: Himalayan Mountain Formation]</strong></p>
+                                <p>Please add an image showing the Himalayan mountain formation process from continental collision.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <h4>Continental-Oceanic Convergent Plate Boundary</h4>
+                    <p>This happens when oceanic and continental plates collide. The oceanic plate subducts beneath the continental plate for ocean crust is denser (rich in iron and magnesium) than continental rock. Here again a subduction zone occurs, as
+                        does a volcanic arc that develops on the continental side of the boundary; in between, sediments sloughed up against the continental margin form an accretionary wedge.</p>
+                    <p>Examples: The Western coast of the Americas, part of the Pacific Ring of Fire. Along the Pacific Northwest coast, oceanic plates subducting beneath the North American Plate which created the Cascadia Subduction Zone, fueling the Cascade
+                        Range volcanoes.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.6: Subduction Zone</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="subduction-zone.jpg" alt="Diagram showing subduction process at continental-oceanic boundary">
+                                <div class="image-caption">Figure 3.6: Diagram showing the subduction process at a continental-oceanic boundary, where the denser oceanic plate sinks beneath the continental plate.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">⏬</div>
+                                <p><strong>[IMAGE REQUIRED: Subduction Zone Diagram]</strong></p>
+                                <p>Please add a diagram showing subduction process at continental-oceanic boundary.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <h4>Oceanic-Oceanic Plate Boundary</h4>
+                    <p>When two oceanic plates collide, one runs over the other which causes it to sink into the mantle forming a subduction zone. <strong>Subduction</strong>, is a geophysical process in which two or more of Earth's tectonic plates converge
+                        and the older, denser plate is pushed beneath the lighter plate and deep into the mantle, causing the seafloor and outermost crust (the lithosphere) to bend and form a steep, V-shaped depression forming trenches. The world's deepest
+                        parts of the ocean are found along trenches.</p>
+                    <p>Example: The Mariana Trench is 11 km deep!</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.7: Mariana Trench</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="mariana-trench.jpg" alt="Mariana Trench formation and location in the Pacific Ocean">
+                                <div class="image-caption">Figure 3.7: The Mariana Trench, the deepest part of the world's oceans, formed by oceanic-oceanic plate convergence.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">🌋</div>
+                                <p><strong>[IMAGE REQUIRED: Mariana Trench]</strong></p>
+                                <p>Please add a photo/diagram showing the Mariana Trench formation.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <h3>3.2.3 Transform Plate Boundaries</h3>
+                    <p><strong>Transform Plate Boundaries</strong> are locations where two plates slide past one another. The fracture zone that forms a transform plate boundary is known as a transform fault. Most transform faults are found in the ocean
+                        basin and connect offsets in the mid-ocean ridges. A smaller number connect mid-ocean ridges and subduction zones.</p>
+                    <p>Example: Alpine Fault of New Zealand. Both the San Andreas Fault and the Alpine Fault.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.8: Transform Boundary</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="transform-boundary.jpg" alt="Diagram showing transform plate boundary with plates sliding past each other">
+                                <div class="image-caption">Figure 3.8: Diagram showing a transform plate boundary where tectonic plates slide horizontally past each other.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">↔️</div>
+                                <p><strong>[IMAGE REQUIRED: Transform Boundary Diagram]</strong></p>
+                                <p>Please add a diagram showing transform plate boundary.</p>
+                            </div> -->
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section3" class="content-section">
+                    <h2>3.3 Relative and Absolute Dating</h2>
+
+                    <h3>3.3.1 Relative Dating</h3>
+                    <p><strong>Relative dating</strong> – subdivisions of the Earth's geology in a specific order based upon relative age relationships most commonly in vertical/stratigraphic position. These subdivisions are given names, most of which can
+                        be recognized globally, usually on the basis of fossils.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.9: Relative Dating Principles</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="relative-dating.jpg" alt="Stratigraphic layers showing relative dating principles">
+                                <div class="image-caption">Figure 3.9: Stratigraphic layers showing relative dating principles including superposition and cross-cutting relationships.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">📊</div>
+                                <p><strong>[IMAGE REQUIRED: Relative Dating Diagram]</strong></p>
+                                <p>Please add a diagram showing stratigraphic layers and relative dating principles.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <h3>3.3.2 Absolute Dating</h3>
+                    <p><strong>Absolute dating</strong> – numerical ages in "millions of years" or some other measurement. These are most obtained via radiometric dating methods performed on appropriate rock types. It is important to realize that with new
+                        information about subdivision or correlation of relative time, or new measurements of absolute time, the dates applied to the time scale can and do change. In addition, like any good scientific measurement, every dated boundary
+                        has an uncertainty associated with it, expressed as "+- X millions of years". These cannot be included in the diagram for practical reasons but can be found in Harland et al. (1990), along with a detailed description of the history
+                        of earlier-proposed time scales and the terminology, methodology and data involved in constructing this geological time scale.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.10: Absolute Dating Methods</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="absolute-dating.jpg"Chart showing absolute dating techniques and timescales">
+                                <div class="image-caption">Figure 3.10: Chart showing various absolute dating techniques and their applicable timescales, including radiometric dating methods.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">⏳</div>
+                                <p><strong>[IMAGE REQUIRED: Absolute Dating Chart]</strong></p>
+                                <p>Please add a chart showing absolute dating techniques and timescales.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <h3>3.3.3 Relative Vs. Absolute Dating</h3>
+                    <div class="table-container">
+                        <div class="table-title">Table 3.1: Relative vs. Absolute Dating Comparison</div>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Relative Dating</th>
+                                    <th>Absolute Dating</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Determines relative order of past events</td>
+                                    <td>Determines numerical age of rocks/fossils</td>
+                                </tr>
+                                <tr>
+                                    <td>No specific dates provided</td>
+                                    <td>Provides specific dates in years</td>
+                                </tr>
+                                <tr>
+                                    <td>Based on stratigraphy principles</td>
+                                    <td>Based on radioactive decay</td>
+                                </tr>
+                                <tr>
+                                    <td>Less expensive</td>
+                                    <td>More expensive techniques</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h4>Methods of Relative Dating:</h4>
+                    <div class="example-box">
+                        <ul>
+                            <li><strong>Stratigraphy:</strong> The oldest dating method which studies the successive placement of layers. It is based on the concept that the lowest layer is the oldest and the topmost layer is the youngest.</li>
+                            <li><strong>Biostratigraphy:</strong> An extended version of stratigraphy where the faunal deposits are used to establish dating. Faunal deposits include remains and fossils of dead animals.</li>
+                            <li><strong>Cross dating:</strong> This method compares the age of remains or fossils found in a layer with the ones found in other layers. The comparison helps establish the relative age of these remains.</li>
+                            <li><strong>Fluorine dating:</strong> Bones from fossils absorb fluorine from the groundwater. The amount of fluorine absorbed indicates how long the fossil has been buried in the sediments.</li>
+                        </ul>
+                    </div>
+
+                    <h4>Methods of Absolute Dating:</h4>
+                    <div class="example-box">
+                        <ul>
+                            <li><strong>Radiometric dating:</strong> This technique solely depends on the traces of radioactive isotopes found in fossils. The rate of decay of these elements helps determine their age, and in turn the age of the rocks.</li>
+                            <li><strong>Amino acid dating:</strong> Physical structure of living beings depends on the protein content in their bodies. The changes in this content help determine the relative age of these fossils.</li>
+                            <li><strong>Dendrochronology:</strong> Each tree has growth rings in its trunk. This technique dates the time or period during which these rings were formed.</li>
+                            <li><strong>Thermoluminescence:</strong> It determines the period during which certain object was last subjected to heat. It is based on the concept that heated objects absorb light and emit electrons. The emissions are measured
+                                to compute the age.</li>
+                        </ul>
+                    </div>
+
+                    <p>The <strong>Law of Superposition</strong> states that younger strata lie on top of older strata. The <strong>Principle of Cross-Cutting Relationships</strong> states that intrusions and faults that cut across rock are necessarily younger
+                        than that rock. Inclusions, or foreign bodies, found inside the rock are necessarily older than that rock.</p>
+                </section>
+
+                <section id="section4" class="content-section">
+                    <h2>3.4 The Geological Time Scale</h2>
+                    <p>The ideas of superposition and evolution provide the basis of the geological time scale, which was developed in a somewhat random fashion (mostly in Europe) during the 19th century. The geologic time scale is a system of chronological
+                        dating that relates geological strata to time. It is used by geologists, paleontologists and other Earth scientists to describe the timing and relationships of events that have occurred during Earth's history.</p>
+
+                    <p>The geological time scale divides the history of Earth into eons, eras, periods and epochs.</p>
+
+                    <h3>3.4.1 Eons</h3>
+                    <p>It has the largest intervals of geologic time. A single eon covers a period of several hundred million years. The history of the Earth has been divided into three eons: Archaean, Proterozoic and Phanerozoic.</p>
+
+                    <div class="example-box">
+                        <ul>
+                            <li><strong>Archaean Eon</strong> – it is the period where life first formed on Earth, archaea and bacteria. Earth cooled down and was able to support continents and oceans.</li>
+                            <li><strong>Proterozoic Eon</strong> – it is the period just before the proliferation of complex life on Earth. There were extensive shallow epicontinental seas and rocks are less metamorphosed than Archean age.</li>
+                            <li><strong>Phanerozoic Eon</strong> – it is the period of visible life where rapid expansion and evolution of life forms occur and fill the various ecological niches available on Earth.</li>
+                        </ul>
+                    </div>
+
+                    <p>The time between Earth's formation and the beginning of the Paleozoic era are often collectively called the <strong>Precambrian time</strong> or also known as the "time of hidden life". This era ranges from 4.6 billion years ago when
+                        the Earth formed to about 544 million years ago when abundant microscopic life appeared.</p>
+
+                    <h3>3.4.2 Eras</h3>
+                    <p>It is the subdivision of eons. The geologic time scale is divided into three eras – Paleozoic (time of ancient life), the Mesozoic (time of middle life) and the Cenozoic (time of recent life).</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.11: Geological Time Scale Eras</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="geological-eras2.jpg" alt="Chart showing three geological eras with time periods and major events">
+                                <div class="image-caption">Figure 3.11: Chart showing the three geological eras (Paleozoic, Mesozoic, Cenozoic) with their time periods and major evolutionary events.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">📅</div>
+                                <p><strong>[IMAGE REQUIRED: Geological Time Scale Chart]</strong></p>
+                                <p>Please add a chart showing the three geological eras with time periods.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <h3>3.4.3 Periods and Epochs</h3>
+                    <p>Each era is further divided into periods and further into epochs.</p>
+
+                    <div class="table-container">
+                        <div class="table-title">Table 3.2: Geological Time Scale Divisions</div>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Era</th>
+                                    <th>Period</th>
+                                    <th>Epoch (Cenozoic only)</th>
+                                    <th>Major Events</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td rowspan="3">Mesozoic</td>
+                                    <td>Triassic</td>
+                                    <td>-</td>
+                                    <td>First dinosaurs, mammals</td>
+                                </tr>
+                                <tr>
+                                    <td>Jurassic</td>
+                                    <td>-</td>
+                                    <td>Age of dinosaurs, first birds</td>
+                                </tr>
+                                <tr>
+                                    <td>Cretaceous</td>
+                                    <td>-</td>
+                                    <td>Flowering plants, dinosaur extinction</td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="2">Cenozoic</td>
+                                    <td rowspan="5">Tertiary</td>
+                                    <td>Paleocene</td>
+                                    <td>Mammals diversify</td>
+                                </tr>
+                                <tr>
+                                    <td>Eocene</td>
+                                    <td>Modern mammals appear</td>
+                                </tr>
+                                <tr>
+                                    <td rowspan="3"></td>
+                                    <td>Oligocene</td>
+                                    <td>Grasslands expand</td>
+                                </tr>
+                                <tr>
+                                    <td>Miocene</td>
+                                    <td>Apes appear</td>
+                                </tr>
+                                <tr>
+                                    <td>Pliocene</td>
+                                    <td>Hominids appear</td>
+                                </tr>
+                                <tr>
+                                    <td></td>
+                                    <td>Quaternary</td>
+                                    <td>Pleistocene</td>
+                                    <td>Ice ages, humans evolve</td>
+                                </tr>
+                                <tr>
+                                    <td></td>
+                                    <td></td>
+                                    <td>Holocene</td>
+                                    <td>Present time</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h4>The Mesozoic Era</h4>
+                    <p>Known as the age of reptiles, Mesozoic Era is made up of three periods: Triassic, Jurassic and Cretaceous. The most significant event was the rise of the dinosaurs. A famous Jurassic deposit is the Morrison Formation, within which
+                        the world's richest storehouse of dinosaurs was preserved. True pines and red woods appeared and rapidly spread. Flowering plants arose and their emergence accelerated the evolution of insects. A major event of this era was the
+                        breakup of Pangea. At the end of this era, the dinosaurs and reptiles were completely wiped out.</p>
+
+                    <h4>The Cenozoic Era</h4>
+                    <p>This era is known as the "age of mammals" because mammals replaced the reptiles as the dominant land animal. It is also sometimes called the "age of flowering plants" because angiosperms replaced gymnosperms as the dominant land plants.
+                        This era is made up of two periods: Tertiary and Quaternary. From oldest to youngest the periods are broken up into the Paleocene, Eocene, Oligocene, Miocene and Pliocene for the Tertiary period and the Pleistocene and Holocene
+                        for the Quaternary period.</p>
+
+                    <p>Climates cooled during this era, hence the widespread glaciation. This era also brought about the advent of humans. The lowered sea level resulted in the land bridges connections between land masses. One of these land bridges provided
+                        the route for human migration from Asia to North America, also throughout the world.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 3.12: Cenozoic Era Timeline</div>
+                        <div class="figure-content">
+                            <!-- IMAGE PLACEHOLDER -->
+                            <div class="image-placeholder">
+                                <img src="cenozoic-timeline.jpg" alt="Timeline showing Cenozoic epochs and major events">
+                                <div class="image-caption">Figure 3.12: Timeline showing Cenozoic epochs and major evolutionary events including mammal diversification and human evolution.</div>
+                            </div>
+                            <!-- Alternative if image not available -->
+                            <!-- <div class="image-missing">
+                                <div class="missing-icon">⏰</div>
+                                <p><strong>[IMAGE REQUIRED: Cenozoic Timeline]</strong></p>
+                                <p>Please add a timeline showing Cenozoic epochs and major events.</p>
+                            </div> -->
+                        </div>
+                    </div>
+
+                    <div class="chapter-summary">
+                        <h3>Chapter 3 Summary</h3>
+                        <p>This chapter covered the fundamental principles of plate tectonics and geological dating:</p>
+                        <ul>
+                            <li><strong>Continental Drift Theory:</strong> Alfred Wegener's theory that continents were once joined in a supercontinent called Pangaea</li>
+                            <li><strong>Plate Tectonics:</strong> Modern understanding of plate movements and boundaries</li>
+                            <li><strong>Plate Boundaries:</strong> Divergent (spreading), Convergent (colliding), and Transform (sliding)</li>
+                            <li><strong>Geological Dating:</strong> Relative dating (sequence of events) vs. Absolute dating (numerical ages)</li>
+                            <li><strong>Geological Time Scale:</strong> Division of Earth's history into Eons, Eras, Periods, and Epochs</li>
+                            <li><strong>Major Eras:</strong> Precambrian, Paleozoic, Mesozoic (Age of Dinosaurs), and Cenozoic (Age of Mammals)</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Chapter Navigation -->
+                <div class="chapter-navigation">
+                    <div class="nav-info">
+                        <span>Chapter 3 of 3</span>
+                        <span id="currentSection">Section 1</span>
+                    </div>
+                    <div class="nav-buttons">
+                        <a href="chapter2.html" class="btn-secondary">← Previous Chapter</a>
+                        <button class="btn-primary" id="markComplete">✓ Mark Chapter Complete</button>
+                        <a href="index.html" class="btn-primary">Back to Home →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page Navigation -->
+            <div class="page-nav">
+                <div class="page-info">
+                    Section <span id="currentSectionNumber">1</span> of <span id="totalSections">4</span>
+                </div>
+                <div class="page-buttons">
+                    <button class="page-btn" id="prevSection">← Prev</button>
+                    <button class="page-btn" id="nextSection">Next →</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <span id="lastRead">Reading Chapter 3</span>
+                </div>
+                <div class="footer-center">
+                    <button class="theme-toggle" id="themeToggle">🌙 Dark Mode</button>
+                </div>
+                <div class="footer-right">
+                    <span id="currentTime">Loading...</span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Progress Toast -->
+        <div class="progress-toast" id="progressToast">
+            <span id="toastMessage">Progress saved</span>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+</body>
+
+</html>

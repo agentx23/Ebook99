@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Offline - Scientia Compendium</title>
+    
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/jpeg" href="icon.jpg">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <style>
+        .offline-content {
+            text-align: center;
+            padding: 60px 20px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .offline-icon {
+            font-size: 4rem;
+            margin-bottom: 20px;
+            color: #f39c12;
+        }
+        
+        .offline-actions {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .cached-content {
+            margin-top: 40px;
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: left;
+        }
+        
+        .cached-content h3 {
+            margin-bottom: 15px;
+            color: #2c3e50;
+        }
+        
+        .cached-links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        
+        .cached-link {
+            padding: 10px 15px;
+            background: white;
+            border-radius: 5px;
+            text-decoration: none;
+            color: #3498db;
+            border: 1px solid #ddd;
+            transition: all 0.3s;
+        }
+        
+        .cached-link:hover {
+            background: #3498db;
+            color: white;
+            transform: translateX(5px);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <div class="book-title">Scientia Compendium</div>
+                    <div class="chapter-title">Offline Mode</div>
+                </div>
+                <div class="header-right">
+                    <button class="offline-indicator offline">
+                        <span class="status-dot"></span>
+                        Offline
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="offline-content">
+                <div class="offline-icon">📶</div>
+                <h1>You're Offline</h1>
+                <p style="font-size: 1.2em; margin: 20px 0; color: #666;">
+                    No internet connection detected. Some features may be limited.
+                </p>
+                <p>
+                    Content you've previously visited is available for offline reading.
+                </p>
+                
+                <div class="offline-actions">
+                    <a href="index.html" class="btn-primary">
+                        ← Back to Home
+                    </a>
+                    <button onclick="location.reload()" class="btn-secondary">
+                        🔄 Retry Connection
+                    </button>
+                </div>
+                
+                <div class="cached-content">
+                    <h3>Available Offline Content:</h3>
+                    <div class="cached-links">
+                        <a href="index.html" class="cached-link">🏠 Home Page</a>
+                        <a href="chapter1.html" class="cached-link">📘 Chapter 1: Fluid Mechanics</a>
+                        <a href="chapter2.html" class="cached-link">📙 Chapter 2: Chemical Reactions</a>
+                        <a href="chapter3.html" class="cached-link">📗 Chapter 3: Plate Tectonics</a>
+                        <a href="quizzes.html" class="cached-link">📝 Interactive Quizzes</a>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 30px; padding: 15px; background: #fff3cd; border-radius: 8px; color: #856404;">
+                    <strong>Tip:</strong> To ensure all content is available offline, visit each chapter while you're online first.
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <span>Working offline</span>
+                </div>
+                <div class="footer-center">
+                    <span id="currentTime">Loading...</span>
+                </div>
+                <div class="footer-right">
+                    <span>📱 PWA Installed</span>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Update time
+        function updateTime() {
+            const now = new Date();
+            const timeElement = document.getElementById('currentTime');
+            if (timeElement) {
+                timeElement.textContent = now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+            }
+        }
+        
+        // Initialize
+        document.addEventListener('DOMContentLoaded', () => {
+            updateTime();
+            setInterval(updateTime, 60000);
+            
+            // Check connection status
+            if (navigator.onLine) {
+                // If back online, redirect to home after 5 seconds
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 5000);
+            }
+        });
+        
+        // Listen for online/offline events
+        window.addEventListener('online', () => {
+            console.log('Back online!');
+            document.querySelector('.offline-indicator').classList.remove('offline');
+            document.querySelector('.offline-indicator').innerHTML = '<span class="status-dot"></span> Online';
+            
+            // Show notification
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: #27ae60;
+                color: white;
+                padding: 15px 20px;
+                border-radius: 8px;
+                box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+                z-index: 10000;
+                animation: slideIn 0.3s ease;
+            `;
+            notification.innerHTML = '✅ Connection restored! Redirecting to home...';
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 2000);
+        });
+        
+        window.addEventListener('offline', () => {
+            console.log('Went offline');
+        });
+    </script>
+</body>
+</html>

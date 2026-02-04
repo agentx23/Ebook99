@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 2: Chemical Reactions and Bonding - Science eBOOK</title>
+    <meta name="description" content="Chapter 2: Chemical Reactions and Bonding - Percent yield, theoretical yield, chemical bonds, and molecular polarity">
+
+    <!-- PWA Meta Tags -->
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" type="image/png" href="icon.jpg">
+    <meta name="theme-color" content="#2c3e50">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- MathJax for formulas -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <!-- Add CSS to fix overlapping formulas -->
+    <style>
+        /* FIX FOR OVERLAPPING FORMULAS */
+        .solution {
+            margin: 25px 0;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 5px solid #2ecc71;
+            overflow-x: auto;
+            overflow-y: hidden;
+            max-width: 100%;
+        }
+        
+        .solution p {
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+        
+        .formula {
+            margin: 20px 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            border-radius: 10px;
+            border-left: 5px solid #3498db;
+            overflow-x: auto;
+            text-align: center;
+            font-size: 1.1em;
+            line-height: 1.8;
+            max-width: 100%;
+            display: block;
+        }
+        
+        .formula mjx-container {
+            display: inline-block !important;
+            max-width: 100% !important;
+            overflow-x: auto !important;
+            padding: 10px 0 !important;
+        }
+        
+        mjx-container[jax="CHTML"] {
+            display: inline-block !important;
+            max-width: 100% !important;
+            overflow-x: auto !important;
+            text-align: center;
+            margin: 10px auto !important;
+        }
+        
+        .step-equation {
+            display: block;
+            margin: 15px 0;
+            padding: 15px;
+            text-align: center;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border: 1px solid #e9ecef;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+        
+        .step-equation mjx-container {
+            display: inline-block !important;
+            max-width: 100% !important;
+            overflow-x: auto !important;
+        }
+        
+        .formula-list {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            margin: 25px 0;
+        }
+        
+        .formula-step {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #e9ecef;
+            margin-bottom: 15px;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+        
+        .formula-step-number {
+            display: inline-block;
+            background: #3498db;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            margin-right: 15px;
+            font-weight: bold;
+        }
+        
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            overflow-x: auto;
+            display: block;
+        }
+        
+        .data-table th {
+            background: #3498db;
+            color: white;
+            padding: 15px;
+            text-align: left;
+        }
+        
+        .data-table td {
+            padding: 15px;
+            border-bottom: 1px solid #e9ecef;
+        }
+        
+        .data-table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+        
+        @media (max-width: 768px) {
+            .formula, .solution, .step-equation {
+                padding: 15px;
+                font-size: 1em;
+            }
+            
+            .formula-step {
+                padding: 15px;
+            }
+            
+            mjx-container[jax="CHTML"] {
+                font-size: 0.9em !important;
+            }
+            
+            .step-equation mjx-container {
+                font-size: 0.9em !important;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .formula, .solution {
+                padding: 12px;
+                margin: 15px 0;
+            }
+            
+            mjx-container[jax="CHTML"] {
+                font-size: 0.8em !important;
+            }
+            
+            .formula-step {
+                padding: 12px;
+            }
+        }
+        
+        .example-box, .figure, .table-container {
+            margin: 20px 0;
+            padding: 20px;
+            border-left: 4px solid #3498db;
+            background-color: #f8f9fa;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+        
+        .bond-diagram, .geometry-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 20px 0;
+        }
+        
+        .bond-item, .geometry-item {
+            flex: 1;
+            min-width: 200px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: white;
+        }
+        
+        .molecule-diagram {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 10px 0;
+            font-size: 1.2em;
+            flex-wrap: wrap;
+        }
+        
+        .atom {
+            padding: 8px 12px;
+            border-radius: 4px;
+            margin: 0 5px;
+            font-weight: bold;
+        }
+        
+        mjx-math {
+            display: inline-block;
+            max-width: 100%;
+            word-wrap: break-word;
+        }
+        
+        .formula-equation {
+            display: block;
+            margin: 15px 0;
+            padding: 10px;
+            overflow-x: auto;
+            max-width: 100%;
+        }
+        
+        .formula-equation mjx-container {
+            display: inline-block !important;
+            max-width: 100% !important;
+            overflow-x: auto !important;
+        }
+        
+        .steps-container {
+            margin: 25px 0;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .step {
+            margin: 15px 0;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        
+        .chapter-summary, .practice-problems {
+            margin: 30px 0;
+            padding: 25px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border: 1px solid #e9ecef;
+        }
+        
+        .flowchart {
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+        
+        .flowchart-step {
+            padding: 10px;
+            margin: 10px 0;
+            background: #e3f2fd;
+            border-radius: 4px;
+            text-align: center;
+        }
+        
+        .flowchart-arrow {
+            text-align: center;
+            margin: 10px 0;
+            font-size: 1.5em;
+        }
+        
+        .flowchart-branch {
+            display: flex;
+            justify-content: space-around;
+            margin: 10px 0;
+        }
+        
+        .flowchart-yes, .flowchart-no {
+            flex: 1;
+            margin: 0 10px;
+        }
+        
+        /* Image Styling */
+        .example-image img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        
+        .image-caption {
+            font-size: 0.9em;
+            color: #666;
+            text-align: center;
+            margin-top: 8px;
+            font-style: italic;
+            margin-bottom: 20px;
+        }
+        
+        .figure-content img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        
+        .image-placeholder {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border: 2px dashed #ddd;
+            border-radius: 8px;
+            margin: 20px 0;
+        }
+        
+        .image-placeholder-icon {
+            font-size: 2em;
+            margin-bottom: 10px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="header-left">
+                    <a href="index.html" class="back-to-home">← Home</a>
+                    <div class="chapter-title" id="currentChapter">Chapter 2: Chemical Reactions and Bonding</div>
+                </div>
+                <div class="header-right">
+                    <div class="streak-counter" id="streakCounter" title="Your reading streak">
+                        <span class="streak-icon">🔥</span>
+                        <span id="streakDays">0</span> day streak
+                    </div>
+                    <button class="offline-indicator" id="offlineStatus">
+                        <span class="status-dot"></span>
+                        Online
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Sidebar -->
+        <nav class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2>Chapter Contents</h2>
+                <button class="close-sidebar" id="closeSidebar">×</button>
+            </div>
+
+            <div class="toc-list">
+                <div class="toc-part">
+                    <h3>CHEMICAL REACTIONS AND BONDING</h3>
+                    <ul>
+                        <li><a href="#section1" class="toc-link active">2.1 Percent Yield and Theoretical Yield</a></li>
+                        <li><a href="#section2" class="toc-link">2.2 Chemical Bonds and Polarity</a></li>
+                        <li><a href="#section3" class="toc-link">2.3 Molecular Geometry</a></li>
+                        <li><a href="#section4" class="toc-link">2.4 Practical Applications</a></li>
+                    </ul>
+                </div>
+
+                <div class="quick-nav">
+                    <a href="index.html" class="btn-secondary">← Back to Home</a>
+                    <div class="chapter-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="chapterProgressFill"></div>
+                        </div>
+                        <span id="chapterProgressText">0% read</span>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Navigation Controls -->
+            <div class="navigation-controls">
+                <button class="nav-btn" id="prevChapter">← Previous Chapter</button>
+                <button class="menu-toggle" id="menuToggle">
+                    <span class="menu-icon">📚</span> Contents
+                </button>
+                <button class="nav-btn" id="nextChapter">Next Chapter →</button>
+            </div>
+
+            <!-- Book Content -->
+            <div class="book-content" id="bookContent">
+                <!-- PERCENT YIELD SECTION -->
+                <section id="section1" class="content-section">
+                    <div class="chapter-header">
+                        <div class="chapter-number">Chapter 2</div>
+                        <h1 class="chapter-title-main">CHEMICAL REACTIONS AND BONDING</h1>
+                    </div>
+
+                    <h2>2.1 Percent Yield and Theoretical Yield</h2>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Pharmaceutical Production -->
+                        <img src="istockphoto-582256640-612x612.jpg" alt="Pharmaceutical production facility showing chemical synthesis equipment" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/2c3e50/ecf0f1?text=Pharmaceutical+Production+Facility';"
+                             style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="image-caption">Figure 2.1: Pharmaceutical production facilities focus on maximizing yield and efficiency in chemical synthesis through precise control of reaction conditions.</div>
+                    </div>
+
+                    <h3>2.1.1 Can we save some money?</h3>
+                    <p>The world of pharmaceutical production is an expensive one. Many drugs have several steps in their synthesis and use costly chemicals. A great deal of research takes place to develop better ways to make drugs faster and more efficiently.
+                        Studying how much of a compound is produced in any given reaction is an important part of cost control.</p>
+
+                    <h3>2.1.2 Percent Yield</h3>
+                    <p>Chemical reactions in the real world do not always go exactly as planned on paper. In the course of an experiment, many things will contribute to the formation of less product than would be predicted. Besides spills and other experimental
+                        errors, there are often losses due to an incomplete reaction, undesirable side reactions, etc. Chemists need a measurement that indicates how successful a reaction has been. This measurement is called the percent yield.</p>
+
+                    <p>To compute the percent yield, it is first necessary to determine how much of the product should be formed based on stoichiometry. This is called the <strong>theoretical yield</strong>, the maximum amount of product that could be formed
+                        from the given amounts of reactants. The <strong>actual yield</strong> is the amount of product that is actually formed when the reaction is carried out in the laboratory. The <strong>percent yield</strong> is the ratio of the
+                        actual yield to the theoretical yield, expressed as a percentage:</p>
+
+                    <div class="formula">
+                        <div class="formula-equation">
+                            \[ \text{Percent Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\% \]
+                        </div>
+                    </div>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Yield Calculation Infographic -->
+                        <img src="yield-calculation-infographic.jpg" alt="Infographic showing the relationship between theoretical yield, actual yield, and percent yield" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/3498db/ecf0f1?text=Yield+Calculation+Infographic';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 2.2: Relationship between theoretical yield, actual yield, and percent yield in chemical reactions.</div>
+                    </div>
+
+                    <p>Percent yield is very important in the manufacture of products. Much time and money is spent improving the percent yield for chemical production. When complex chemicals are synthesized by many different reactions, one step with a low
+                        percent yield can quickly cause a large waste of reactants and unnecessary expense.</p>
+
+                    <p>Typically, percent yields are understandably less than 100% because of the reasons indicated earlier. However, percent yields greater than 100% are possible if the measured product of the reaction contains impurities that cause its
+                        mass to be greater than it actually would be if the product was pure. When a chemist synthesizes a desired chemical, he or she is always careful to purify the products of the reaction.</p>
+
+                    <h3>2.1.3 Sample Problem: Calculating the Theoretical Yield and the Percent Yield</h3>
+                    <p>Potassium chlorate decomposes upon slight heating in the presence of a catalyst according to the reaction below:</p>
+
+                    <div class="formula">
+                        <div class="formula-equation">
+                            \[ 2KClO_3(s) \rightarrow 2KCl(s) + 3O_2(g) \]
+                        </div>
+                    </div>
+
+                    <p>In a certain experiment, 40.0 g KClO₃ is heated until it completely decomposes. What is the theoretical yield of oxygen gas? The experiment is performed and the oxygen gas is collected and its mass is found to be 14.9 g. What is the
+                        percent yield for the reaction?</p>
+
+                    <p><strong>First, we will calculate the theoretical yield based on the stoichiometry.</strong></p>
+
+                    <p><strong>Step 1: List the known quantities and plan the problem.</strong></p>
+
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Known</th>
+                                    <th>Unknown</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>• given: mass of KClO₃ = 40.0 g<br>• molar mass KClO₃ = 122.55 g/mol<br>• molar mass O₂ = 32.00 g/mol</td>
+                                    <td>• theoretical yield O₂ = ? g</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p>Apply stoichiometry to convert from the mass of a reactant to the mass of a product:</p>
+
+                    <p><strong>Step 2: Solve</strong></p>
+
+                    <div class="solution">
+                        <p><strong>Solution:</strong></p>
+                        
+                        <div class="formula-step">
+                            <span class="formula-step-number">1</span>
+                            Convert mass of KClO₃ to moles:
+                            <div class="step-equation">
+                                \[ \text{moles of } KClO_3 = \frac{40.0 \text{ g}}{122.55 \text{ g/mol}} = 0.3264 \text{ mol} \]
+                            </div>
+                        </div>
+                        
+                        <div class="formula-step">
+                            <span class="formula-step-number">2</span>
+                            Use mole ratio from balanced equation:
+                            <p>From equation: \( 2KClO_3 \rightarrow 3O_2 \)</p>
+                            <div class="step-equation">
+                                \[ \text{moles of } O_2 = 0.3264 \text{ mol } KClO_3 \times \frac{3 \text{ mol } O_2}{2 \text{ mol } KClO_3} = 0.4896 \text{ mol } O_2 \]
+                            </div>
+                        </div>
+                        
+                        <div class="formula-step">
+                            <span class="formula-step-number">3</span>
+                            Convert moles of O₂ to mass:
+                            <div class="step-equation">
+                                \[ \text{mass of } O_2 = 0.4896 \text{ mol} \times 32.00 \text{ g/mol} = 15.7 \text{ g} \]
+                            </div>
+                        </div>
+                        
+                        <div style="margin-top: 20px; padding: 15px; background: #e3f2fd; border-radius: 8px; text-align: center;">
+                            <strong>Theoretical yield = 15.7 g O₂</strong>
+                        </div>
+                    </div>
+
+                    <p><strong>Step 3: Think about your result.</strong></p>
+                    <p>The mass of oxygen gas must be less than the 40.0 g of potassium chlorate that was decomposed.</p>
+
+                    <div class="example-image">
+                        <!-- IMAGE: KClO3 Decomposition Experiment -->
+                        <img src="kclo3-decomposition-experiment.jpg" alt="Laboratory setup showing potassium chlorate decomposition experiment" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/9b59b6/ecf0f1?text=KClO3+Decomposition+Experiment';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 2.3: Laboratory setup for potassium chlorate decomposition experiment to produce oxygen gas.</div>
+                    </div>
+
+                    <p><strong>Now, we use the actual yield and the theoretical yield to calculate the percent yield.</strong></p>
+
+                    <p><strong>Step 1: List the known quantities and plan the problem.</strong></p>
+
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Known</th>
+                                    <th>Unknown</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>• Actual yield = 14.9 g<br>• Theoretical yield = 15.7 g</td>
+                                    <td>• Percent yield = ? %</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p>Use the percent yield equation:</p>
+
+                    <div class="solution">
+                        <p><strong>Step 2: Solve</strong></p>
+                        
+                        <div class="formula-step">
+                            <span class="formula-step-number">1</span>
+                            Apply the percent yield formula:
+                            <div class="step-equation">
+                                \[ \text{Percent Yield} = \frac{\text{Actual Yield}}{\text{Theoretical Yield}} \times 100\% \]
+                            </div>
+                        </div>
+                        
+                        <div class="formula-step">
+                            <span class="formula-step-number">2</span>
+                            Substitute the values:
+                            <div class="step-equation">
+                                \[ \text{Percent Yield} = \frac{14.9 \text{ g}}{15.7 \text{ g}} \times 100\% \]
+                            </div>
+                        </div>
+                        
+                        <div class="formula-step">
+                            <span class="formula-step-number">3</span>
+                            Calculate the result:
+                            <div class="step-equation">
+                                \[ \text{Percent Yield} = 94.9\% \]
+                            </div>
+                        </div>
+                    </div>
+
+                    <p><strong>Step 3: Think about your result.</strong></p>
+                    <p>Since the actual yield is slightly less than the theoretical yield, the percent yield is just under 100%.</p>
+
+                    <h3>2.1.4 Summary</h3>
+                    <ul>
+                        <li><strong>Theoretical yield</strong> is calculated based on the stoichiometry of the chemical equation.</li>
+                        <li>The <strong>actual yield</strong> is experimentally determined.</li>
+                        <li>The <strong>percent yield</strong> is determined by calculating the ratio of actual yield/theoretical yield.</li>
+                    </ul>
+
+                    <div class="example-box">
+                        <strong>Practice Problem 1:</strong>
+                        <p>A chemist synthesizes aspirin in the lab. The theoretical yield is calculated to be 120.0 g, but only 98.5 g is actually obtained. What is the percent yield of this reaction?</p>
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            <div class="step-equation">
+                                \[ \text{Percent Yield} = \frac{98.5 \text{ g}}{120.0 \text{ g}} \times 100\% = 82.1\% \]
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Practice Problem 2:</strong>
+                        <p>In the synthesis of ammonia: N₂ + 3H₂ → 2NH₃, if you start with 28.0 g of N₂ and obtain 30.0 g of NH₃, what is the percent yield? (Molar masses: N₂ = 28.0 g/mol, NH₃ = 17.0 g/mol)</p>
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            
+                            <div class="formula-list">
+                                <div class="formula-step">
+                                    <span class="formula-step-number">1</span>
+                                    Moles of N₂:
+                                    <div class="step-equation">
+                                        \[ \text{Moles of N}_2 = \frac{28.0 \text{ g}}{28.0 \text{ g/mol}} = 1.00 \text{ mol} \]
+                                    </div>
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">2</span>
+                                    Theoretical moles of NH₃:
+                                    <div class="step-equation">
+                                        \[ \text{Theoretical moles of NH}_3 = 1.00 \text{ mol N}_2 \times \frac{2 \text{ mol NH}_3}{1 \text{ mol N}_2} = 2.00 \text{ mol NH}_3 \]
+                                    </div>
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">3</span>
+                                    Theoretical mass of NH₃:
+                                    <div class="step-equation">
+                                        \[ \text{Theoretical mass of NH}_3 = 2.00 \text{ mol} \times 17.0 \text{ g/mol} = 34.0 \text{ g} \]
+                                    </div>
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">4</span>
+                                    Percent Yield:
+                                    <div class="step-equation">
+                                        \[ \text{Percent Yield} = \frac{30.0 \text{ g}}{34.0 \text{ g}} \times 100\% = 88.2\% \]
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section2" class="content-section">
+                    <h2>2.2 Chemical Bonds and Polarity</h2>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Periodic Table with Electronegativity -->
+                        <img src="periodic-table-electronegativity.jpg" alt="Periodic Table showing electronegativity values and trends" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/2980b9/ecf0f1?text=Periodic+Table+with+Electronegativity+Trends';"
+                             style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="image-caption">Figure 2.4: Periodic Table showing electronegativity trends - increasing from left to right across periods and decreasing from top to bottom within groups.</div>
+                    </div>
+
+                    <p>Chemical bonds are formed when atoms lose, accept or share electrons. An <strong>ionic bond</strong> occurs when there is a transfer of one or more valence electrons from one atom to another. It exists between metal and nonmetal atoms
+                        where metal loses electron/s while nonmetal accepts the electron/s donated by metal. On the other hand, when two nonmetal atoms combine, neither of them loses or gains electron. Instead, electron pairs are being shared by both
+                        atoms and the type of chemical bond formed is called <strong>covalent bond</strong>.</p>
+
+                    <h3>2.2.1 Polarity of Bonds and Electronegativity</h3>
+                    <p><strong>Electronegativity (EN)</strong> measures the relative tendency of an atom to attract electrons to itself when chemically combined with other atom. Take a look at the electronegativity values of some elements on Fig.1. What
+                        have you noticed? Correct! It increases within period (from left to right) and decreases within a group (from top to bottom). Take note also that the higher the value of EN, the more it tends to attract electron towards itself.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 2.5: Electronegativity Trends in Periodic Table</div>
+                        <div class="figure-content">
+                            <!-- IMAGE: Detailed Electronegativity Chart -->
+                            <img src="periodic-table-electronegativity.jpg" alt="Detailed chart showing electronegativity values and periodic trends" 
+                                 onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/e74c3c/ecf0f1?text=Electronegativity+Trends+Chart';"
+                                 style="width: 100%; border-radius: 8px; margin-bottom: 10px;">
+                            <p>Electronegativity increases from left to right across a period and decreases from top to bottom within a group.</p>
+                            <div class="image-caption">Figure 2.5: Visualization of electronegativity trends showing Pauling scale values for selected elements.</div>
+                        </div>
+                    </div>
+
+                    <p>We could use the electronegativity values of the atoms involved to get the absolute electronegativity difference (ΔEN) which will help us in predicting what type of chemical bond (ionic, polar covalent or nonpolar covalent) that would
+                        exist between them. Table 1 shows the type of bond based on the electronegativity difference of bonded atoms.</p>
+
+                    <div class="table-container">
+                        <div class="table-title">Table 2.1: Type of bond based on electronegativity difference (ΔEN) of bonded atoms</div>
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Type of Bond</th>
+                                    <th>Electronegativity Difference (ΔEN)</th>
+                                    <th>Characteristics</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>Ionic</td>
+                                    <td>≥ 1.7</td>
+                                    <td>Complete transfer of electrons, metal + nonmetal</td>
+                                </tr>
+                                <tr>
+                                    <td>Polar Covalent</td>
+                                    <td>0.5 to 1.6</td>
+                                    <td>Unequal sharing of electrons</td>
+                                </tr>
+                                <tr>
+                                    <td>Nonpolar Covalent</td>
+                                    <td>≤ 0.4</td>
+                                    <td>Equal sharing of electrons</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Bond Types Visualization -->
+                        <img src="bond-types-visualization.jpg" alt="Visual comparison of ionic, polar covalent, and nonpolar covalent bonds" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/2ecc71/ecf0f1?text=Bond+Types+Visualization';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 2.6: Visual comparison showing electron distribution in ionic, polar covalent, and nonpolar covalent bonds.</div>
+                    </div>
+
+                    <p>For example, you are asked to predict what type of bond is present between the following pairs of atoms by determining their electronegativity difference.</p>
+
+                    <ol>
+                        <li>Ca and Cl</li>
+                        <li>Cl and Cl</li>
+                        <li>H and Cl</li>
+                        <li>S and O</li>
+                        <li>C and N</li>
+                    </ol>
+
+                    <div class="solution">
+                        <p><strong>Solution:</strong></p>
+                        
+                        <div class="formula-list">
+                            <div class="formula-step">
+                                <span class="formula-step-number">1</span>
+                                EN<sub>Ca</sub> = 1.0, EN<sub>Cl</sub> = 3.0, ΔEN = |1.0 - 3.0| = 2.0 → <strong>ionic bond</strong>
+                            </div>
+                            
+                            <div class="formula-step">
+                                <span class="formula-step-number">2</span>
+                                EN<sub>Cl</sub> = 3.0, EN<sub>Cl</sub> = 3.0, ΔEN = |3.0 - 3.0| = 0 → <strong>nonpolar covalent bond</strong>
+                            </div>
+                            
+                            <div class="formula-step">
+                                <span class="formula-step-number">3</span>
+                                EN<sub>H</sub> = 2.1, EN<sub>Cl</sub> = 3.0, ΔEN = |2.1 - 3.0| = 0.9 → <strong>polar covalent bond</strong>
+                            </div>
+                            
+                            <div class="formula-step">
+                                <span class="formula-step-number">4</span>
+                                EN<sub>S</sub> = 2.5, EN<sub>O</sub> = 3.5, ΔEN = |2.5 - 3.5| = 1.0 → <strong>polar covalent bond</strong>
+                            </div>
+                            
+                            <div class="formula-step">
+                                <span class="formula-step-number">5</span>
+                                EN<sub>C</sub> = 2.5, EN<sub>N</sub> = 3.0, ΔEN = |2.5 - 3.0| = 0.5 → <strong>polar covalent bond</strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>Using the above examples, let us know more about polar and nonpolar covalent bonds. A <strong>polar covalent bond</strong> is formed when electrons are shared unequally by two atoms in a compound. The bonded pair of atoms form an electric
+                        dipole (represented by ⟶). Dipole means "two poles" which means that a molecule has one positive end and one negative end. In this type of bond, the atom with the higher EN value becomes the partial negative pole (symbolized as
+                        δ⁻) while the atom with the lower EN value becomes the partially positive (symbolized as δ⁺) pole. Always bear in mind that the direction of the arrow is always pointing from a more electropositive pole to the more electronegative
+                        pole.
+                    </p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 2.7: Polar and Nonpolar Covalent Bonds</div>
+                        <div class="figure-content">
+                            <div class="bond-diagram">
+                                <div class="bond-item">
+                                    <h4>(a) Polar bond between H and Cl</h4>
+                                    <div class="molecule-diagram">
+                                        <div class="atom" style="background-color: #ffcccc;">H<sup>δ+</sup></div>
+                                        <div class="bond-arrow">⟶</div>
+                                        <div class="atom" style="background-color: #ccffcc;">Cl<sup>δ-</sup></div>
+                                    </div>
+                                    <p>H has lower EN (2.1) than Cl (3.0), thus the direction of the arrow is from H pointing to Cl. The chlorine atom has greater electron density.</p>
+                                </div>
+                                <div class="bond-item">
+                                    <h4>(b) Nonpolar bond between two Cl atoms</h4>
+                                    <div class="molecule-diagram">
+                                        <div class="atom" style="background-color: #ccccff;">Cl</div>
+                                        <div class="bond-equal">—</div>
+                                        <div class="atom" style="background-color: #ccccff;">Cl</div>
+                                    </div>
+                                    <p>Both Cl atoms have the same EN (3.0), so electrons are shared equally. This is a nonpolar covalent bond with equal electron density.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Electron Density Maps -->
+                        <img src="electron-density-maps.jpg" alt="Electron density maps showing charge distribution in polar and nonpolar bonds" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/9b59b6/ecf0f1?text=Electron+Density+Maps';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 2.8: Electron density maps showing charge distribution differences between polar and nonpolar covalent bonds.</div>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Practice Problem 3:</strong>
+                        <p>Determine the type of bond in each pair and draw the dipole if applicable:</p>
+                        <ol type="a">
+                            <li>Na and Cl (EN<sub>Na</sub> = 0.9, EN<sub>Cl</sub> = 3.0)</li>
+                            <li>C and O (EN<sub>C</sub> = 2.5, EN<sub>O</sub> = 3.5)</li>
+                            <li>H and H (EN<sub>H</sub> = 2.1, EN<sub>H</sub> = 2.1)</li>
+                        </ol>
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            
+                            <div class="formula-list">
+                                <div class="formula-step">
+                                    <span class="formula-step-number">a</span>
+                                    ΔEN = |0.9 - 3.0| = 2.1 → <strong>Ionic bond</strong> (Na⁺Cl⁻)
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">b</span>
+                                    ΔEN = |2.5 - 3.5| = 1.0 → <strong>Polar covalent bond</strong> (C<sup>δ+</sup>⟶O<sup>δ-</sup>)
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">c</span>
+                                    ΔEN = |2.1 - 2.1| = 0 → <strong>Nonpolar covalent bond</strong> (H—H)
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section3" class="content-section">
+                    <h2>2.3 Polarity of Molecules and Molecular Geometry</h2>
+
+                    <div class="example-image">
+                        <!-- IMAGE: 3D Molecular Models -->
+                        <img src="3d-molecular-models.jpg" alt="3D models showing different molecular geometries and their polarities" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/f39c12/ecf0f1?text=3D+Molecular+Models+and+Geometries';"
+                             style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="image-caption">Figure 2.9: 3D molecular models demonstrating different geometries and their effect on molecular polarity.</div>
+                    </div>
+
+                    <p>You just have learned how to predict the type of bond polarity simply by calculating the electronegativity difference of atoms (specifically two atoms). The next question is, how about for those molecules consisting of more than two
+                        atoms like H₂O, CCl₄, NH₃ and CO₂? For polyatomic molecules, both the bond polarity and molecular shape determine the overall molecular polarity. In terms of molecular geometry, the valence shell electron pair repulsion (VSEPR)
+                        theory would help us to determine the spatial arrangement of atoms in a polyatomic molecule.</p>
+
+                    <p>You can predict the shape or molecular geometry of a substance using the following steps:</p>
+
+                    <div class="steps-container">
+                        <div class="step">
+                            <strong>Step 1:</strong> Determine the central atom of a molecule. The central atom is the least electronegative element.
+                        </div>
+                        <div class="step">
+                            <strong>Step 2:</strong> Draw the appropriate Lewis dot structure for the molecule.
+                        </div>
+                        <div class="step">
+                            <strong>Step 3:</strong> Count the number of bonding pairs of electrons and non-bonding (or lone pairs) around the central atom.
+                        </div>
+                        <div class="step">
+                            <strong>Step 4:</strong> Determine the electron pair orientation using the total number of electron pairs.
+                        </div>
+                        <div class="step">
+                            <strong>Step 5:</strong> Name the shape based on the location of the atoms.
+                        </div>
+                    </div>
+
+                    <div class="example-image">
+                        <!-- IMAGE: VSEPR Decision Tree -->
+                        <img src="vsepr-decision-tree.jpg" alt="Flowchart showing VSEPR theory decision process for determining molecular geometry" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/3498db/ecf0f1?text=VSEPR+Decision+Tree';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 2.10: VSEPR theory decision tree for predicting molecular geometries based on electron pairs.</div>
+                    </div>
+
+                    <h3>2.3.1 Different Molecular Shapes</h3>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 2.11: Common Molecular Geometries</div>
+                        <div class="figure-content">
+                            <div class="geometry-grid">
+                                <div class="geometry-item">
+                                    <h4>Linear</h4>
+                                    <div class="molecule-diagram">
+                                        <div class="atom">O</div>
+                                        <div class="bond-double">=</div>
+                                        <div class="atom">C</div>
+                                        <div class="bond-double">=</div>
+                                        <div class="atom">O</div>
+                                    </div>
+                                    <p>Example: CO₂<br>2 bonding pairs, 0 lone pairs</p>
+                                </div>
+                                <div class="geometry-item">
+                                    <h4>Bent</h4>
+                                    <div class="molecule-diagram">
+                                        <div class="atom">O</div>
+                                        <div class="bond-single">—</div>
+                                        <div class="atom">H</div>
+                                        <br>
+                                        <div class="atom">H</div>
+                                    </div>
+                                    <p>Example: H₂O<br>2 bonding pairs, 2 lone pairs</p>
+                                </div>
+                                <div class="geometry-item">
+                                    <h4>Trigonal Planar</h4>
+                                    <div class="molecule-diagram">
+                                        <div class="atom">Cl</div>
+                                        <div class="bond-single">—</div>
+                                        <div class="atom">B</div>
+                                        <div class="bond-single">—</div>
+                                        <div class="atom">Cl</div>
+                                        <br>
+                                        <div class="atom" style="margin-left: 20px;">Cl</div>
+                                    </div>
+                                    <p>Example: BCl₃<br>3 bonding pairs, 0 lone pairs</p>
+                                </div>
+                                <div class="geometry-item">
+                                    <h4>Tetrahedral</h4>
+                                    <div class="molecule-diagram">
+                                        <div class="atom">Cl</div>
+                                        <br>
+                                        <div class="atom">Cl</div>
+                                        <div class="bond-single">—</div>
+                                        <div class="atom">C</div>
+                                        <div class="bond-single">—</div>
+                                        <div class="atom">Cl</div>
+                                        <br>
+                                        <div class="atom" style="margin-left: 20px;">H</div>
+                                    </div>
+                                    <p>Example: CHCl₃<br>4 bonding pairs, 0 lone pairs</p>
+                                </div>
+                                <div class="geometry-item">
+                                    <h4>Trigonal Pyramidal</h4>
+                                    <div class="molecule-diagram">
+                                        <div class="atom">H</div>
+                                        <br>
+                                        <div class="atom">H</div>
+                                        <div class="bond-single">—</div>
+                                        <div class="atom">N</div>
+                                        <br>
+                                        <div class="atom" style="margin-left: 20px;">H</div>
+                                    </div>
+                                    <p>Example: NH₃<br>3 bonding pairs, 1 lone pair</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Molecular Geometry Comparison -->
+                        <img src="molecular-geometry-comparison.jpg" alt="Side-by-side comparison of common molecular geometries with bond angles" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/2ecc71/ecf0f1?text=Molecular+Geometry+Comparison';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 2.12: Comparison of common molecular geometries with their bond angles and electron pair arrangements.</div>
+                    </div>
+
+                    <h3>2.3.2 Consider the examples below:</h3>
+
+                    <div class="example-box">
+                        <strong>Example 1: Predict the molecular geometry of BCl₃</strong>
+                        <div class="solution">
+                            
+                            <div class="formula-list">
+                                <div class="formula-step">
+                                    <span class="formula-step-number">1</span>
+                                    EN<sub>B</sub> = 2.0, EN<sub>Cl</sub> = 3.0 therefore, B will be the central atom and three Cl atoms are attached to it. By looking at the chemical formula, you will also have an idea that boron will be the central atom and three atoms of chlorine are attached to it.
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">2</span>
+                                    <img src="bcl3-lewis-structure.jpg, co2-lewis-structure.jpg, chcl3-lewis-structure.jpg" alt="Lewis structure of BCl₃ showing trigonal planar arrangement" 
+                                         onerror="this.onerror=null; this.src='https://via.placeholder.com/400x200/3498db/ecf0f1?text=BCl3+Lewis+Structure';"
+                                         style="width: 100%; max-width: 400px; border-radius: 4px; margin: 10px 0;">
+                                    <p><em>Lewis structure: B in center with three Cl atoms, each with 3 lone pairs</em></p>
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">3</span>
+                                    The central atom has three electron pairs: 3 bonded pairs and no lone pair.
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">4</span>
+                                    The electron pair orientation for three electrons is trigonal planar.
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">5</span>
+                                    The molecular shape of BCl₃ is <strong>trigonal planar</strong>.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 2: Predict the molecular geometry of CO₂</strong>
+                        <div class="solution">
+                            
+                            <div class="formula-list">
+                                <div class="formula-step">
+                                    <span class="formula-step-number">1</span>
+                                    EN<sub>C</sub> = 2.5, EN<sub>O</sub> = 3.0 therefore, C will be the central atom and two O atoms will be attached to it.
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">2</span>
+                                    <img src="co2-lewis-structure.jpg"Lewis structure of CO₂ showing linear arrangement with double bonds" 
+                                         onerror="this.onerror=null; this.src='https://via.placeholder.com/400x200/e74c3c/ecf0f1?text=CO2+Lewis+Structure';"
+                                         style="width: 100%; max-width: 400px; border-radius: 4px; margin: 10px 0;">
+                                    <p><em>Lewis structure: C in center double-bonded to two O atoms, each with 2 lone pairs</em></p>
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">3</span>
+                                    For the purpose of determining the position of the bonding pairs, let us count the double bonds as one bonding pair. Therefore, CO₂ has two bonding pairs of electron.
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">4</span>
+                                    The electron pair orientation for two electron pairs is linear.
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">5</span>
+                                    The molecular shape of CO₂ is <strong>linear</strong>.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Example 3: Predict the molecular geometry of CHCl₃</strong>
+                        <div class="solution">
+                            
+                            <div class="formula-list">
+                                <div class="formula-step">
+                                    <span class="formula-step-number">1</span>
+                                    EN<sub>C</sub> = 2.5, EN<sub>H</sub> = 2.1 and EN<sub>Cl</sub> = 3.0. Because carbon is less electronegative than chlorine and hydrogen is normally terminal atom, C must be the central atom.
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">2</span>
+                                    <img src="chcl3-lewis-structure.jpg" alt="Lewis structure of CHCl₃ showing tetrahedral arrangement" 
+                                         onerror="this.onerror=null; this.src='https://via.placeholder.com/400x200/2ecc71/ecf0f1?text=CHCl3+Lewis+Structure';"
+                                         style="width: 100%; max-width: 400px; border-radius: 4px; margin: 10px 0;">
+                                    <p><em>Lewis structure: C in center with one H and three Cl atoms</em></p>
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">3</span>
+                                    There are four bonding electron pairs.
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">4</span>
+                                    The electron pair orientation for four electron pairs is tetrahedral.
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">5</span>
+                                    The molecular shape of CHCl₃ is <strong>tetrahedral</strong>.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p>Now that you have learned how to determine the molecular geometry, let us now go on to our discussion of polarity of molecules based on molecular shapes. You may study the diagram below and we will use it as our guide.</p>
+
+                    <div class="figure">
+                        <div class="figure-title">Figure 2.13: Flowchart to determine if a molecule is polar or nonpolar</div>
+                        <div class="figure-content">
+                            <div class="flowchart">
+                                <div class="flowchart-step">Start: Molecule with polar bonds</div>
+                                <div class="flowchart-arrow">↓</div>
+                                <div class="flowchart-step">Are all terminal atoms the same?</div>
+                                <div class="flowchart-branch">
+                                    <div class="flowchart-yes">
+                                        <div class="flowchart-step">NO → POLAR</div>
+                                    </div>
+                                    <div class="flowchart-no">
+                                        <div class="flowchart-step">YES → Are there lone pairs on central atom?</div>
+                                        <div class="flowchart-arrow">↓</div>
+                                        <div class="flowchart-branch">
+                                            <div class="flowchart-yes">
+                                                <div class="flowchart-step">YES → POLAR</div>
+                                            </div>
+                                            <div class="flowchart-no">
+                                                <div class="flowchart-step">NO → NONPOLAR</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Molecular Polarity Examples -->
+                        <img src="molecular-polarity.jpg" alt="Examples of polar and nonpolar molecules with their dipole moments" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/9b59b6/ecf0f1?text=Molecular+Polarity+Examples';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 2.14: Examples of polar and nonpolar molecules showing how symmetry affects overall molecular polarity.</div>
+                    </div>
+
+                    <p>Going back to our previous examples, let us try to determine the polarity of molecules of BCl₃, CO₂ and CHCl₃.</p>
+
+                    <div class="solution">
+                        
+                        <div class="formula-list">
+                            <div class="formula-step">
+                                <span class="formula-step-number">BCl₃</span>
+                                The atoms are symmetrically arranged (trigonal planar) and the attached atoms to the central atom are all the same (three Cl atoms). In a symmetrical molecule, the sum of the bond dipole is equal to zero (because they cancel out) which leads to the formation of nonpolar molecule. Therefore, BCl₃ is <strong>nonpolar</strong>.
+                                <img src="bcl3-polarity.jpg" alt="BCl₃ nonpolar molecule showing symmetric charge distribution" 
+                                     onerror="this.onerror=null; this.src='https://via.placeholder.com/300x150/3498db/ecf0f1?text=BCl3+Nonpolar';"
+                                     style="width: 100%; max-width: 300px; border-radius: 4px; margin: 10px 0;">
+                            </div>
+                            
+                            <div class="formula-step">
+                                <span class="formula-step-number">CO₂</span>
+                                The atoms are symmetrically arranged (linear) and the attached atoms to the central atom are all the same (two O atoms). The bond dipoles cancel each other out. Therefore, CO₂ is <strong>nonpolar</strong>.
+                                <img src="co2-polarity.jpg" alt="CO₂ nonpolar molecule showing canceling dipole moments" 
+                                     onerror="this.onerror=null; this.src='https://via.placeholder.com/300x150/e74c3c/ecf0f1?text=CO2+Nonpolar';"
+                                     style="width: 100%; max-width: 300px; border-radius: 4px; margin: 10px 0;">
+                            </div>
+                            
+                            <div class="formula-step">
+                                <span class="formula-step-number">CHCl₃</span>
+                                Although it has a symmetrical arrangement (tetrahedral), the atoms attached to the central atom are not all the same (3 chlorine atoms and 1 hydrogen atom). The bond dipoles do not cancel completely. This causes CHCl₃ to become a <strong>polar molecule</strong>.
+                                <img src="chcl3-polarity.jpg" alt="CHCl₃ polar molecule showing net dipole moment" 
+                                     onerror="this.onerror=null; this.src='https://via.placeholder.com/300x150/2ecc71/ecf0f1?text=CHCl3+Polar';"
+                                     style="width: 100%; max-width: 300px; border-radius: 4px; margin: 10px 0;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="example-box">
+                        <strong>Practice Problem 4:</strong>
+                        <p>Determine the molecular geometry and polarity of the following molecules:</p>
+                        <ol type="a">
+                            <li>NH₃ (EN<sub>N</sub> = 3.0, EN<sub>H</sub> = 2.1)</li>
+                            <li>CCl₄ (EN<sub>C</sub> = 2.5, EN<sub>Cl</sub> = 3.0)</li>
+                            <li>H₂O (EN<sub>O</sub> = 3.5, EN<sub>H</sub> = 2.1)</li>
+                        </ol>
+                        <div class="solution">
+                            <p><strong>Solution:</strong></p>
+                            
+                            <div class="formula-list">
+                                <div class="formula-step">
+                                    <span class="formula-step-number">a</span>
+                                    <strong>NH₃:</strong> Trigonal pyramidal geometry (3 bonding pairs, 1 lone pair on N). Polar molecule (asymmetric shape with polar N-H bonds).
+                                    <img src="nh3-polarity.jpg" alt="NH₃ polar molecule with trigonal pyramidal geometry" 
+                                         onerror="this.onerror=null; this.src='https://via.placeholder.com/250x150/3498db/ecf0f1?text=NH3+Polar';"
+                                         style="width: 100%; max-width: 250px; border-radius: 4px; margin: 10px 0;">
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">b</span>
+                                    <strong>CCl₄:</strong> Tetrahedral geometry (4 bonding pairs). Nonpolar molecule (symmetric with all terminal atoms same).
+                                    <img src="ccl4-polarity.jpg" alt="CCl₄ nonpolar molecule with tetrahedral geometry" 
+                                         onerror="this.onerror=null; this.src='https://via.placeholder.com/250x150/e74c3c/ecf0f1?text=CCl4+Nonpolar';"
+                                         style="width: 100%; max-width: 250px; border-radius: 4px; margin: 10px 0;">
+                                </div>
+                                
+                                <div class="formula-step">
+                                    <span class="formula-step-number">c</span>
+                                    <strong>H₂O:</strong> Bent geometry (2 bonding pairs, 2 lone pairs on O). Polar molecule (asymmetric shape with polar O-H bonds).
+                                    <img src="h2o-polarity.jpg" alt="H₂O polar molecule with bent geometry" 
+                                         onerror="this.onerror=null; this.src='https://via.placeholder.com/250x150/2ecc71/ecf0f1?text=H2O+Polar';"
+                                         style="width: 100%; max-width: 250px; border-radius: 4px; margin: 10px 0;">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="section4" class="content-section">
+                    <h2>2.4 Practical Applications</h2>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Industrial Applications -->
+                        <img src="industrial-applications.jpg" alt="Industrial applications of chemical bonding concepts in various fields" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x400/34495e/ecf0f1?text=Industrial+Applications+of+Chemistry';"
+                             style="width: 100%; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="image-caption">Figure 2.15: Practical applications of chemical bonding concepts in pharmaceuticals, materials science, and environmental technology.</div>
+                    </div>
+
+                    <h3>2.4.1 Pharmaceutical Industry Applications</h3>
+                    <ul>
+                        <li><strong>Drug Synthesis Optimization:</strong> Percent yield calculations help pharmaceutical companies maximize production efficiency and reduce costs in drug manufacturing.</li>
+                        <li><strong>Quality Control:</strong> Understanding theoretical yield helps in detecting impurities and ensuring product purity.</li>
+                        <li><strong>Process Scaling:</strong> From laboratory to industrial scale, yield calculations are crucial for economic viability.</li>
+                    </ul>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Pharmaceutical Manufacturing -->
+                        <img src="pharmaceutical-manufacturing.jpg" alt="Pharmaceutical manufacturing process showing quality control and yield optimization" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/3498db/ecf0f1?text=Pharmaceutical+Manufacturing';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 2.16: Pharmaceutical manufacturing facilities use percent yield calculations to optimize drug production and reduce costs.</div>
+                    </div>
+
+                    <h3>2.4.2 Materials Science Applications</h3>
+                    <ul>
+                        <li><strong>Polymer Design:</strong> Understanding molecular polarity helps in designing materials with specific properties like water resistance or adhesion.</li>
+                        <li><strong>Semiconductor Manufacturing:</strong> Precise control of chemical reactions with high yields is essential for chip production.</li>
+                        <li><strong>Catalyst Development:</strong> Improving reaction yields through better catalysts in industrial processes.</li>
+                    </ul>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Materials Science Applications -->
+                        <img src="materials-science-applications.jpg" alt="Materials science applications showing polymers, semiconductors, and catalysts" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/2ecc71/ecf0f1?text=Materials+Science+Applications';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 2.17: Materials science applications where understanding chemical bonding is crucial for developing advanced materials.</div>
+                    </div>
+
+                    <h3>2.4.3 Environmental Applications</h3>
+                    <ul>
+                        <li><strong>Green Chemistry:</strong> Maximizing percent yield reduces waste and environmental impact.</li>
+                        <li><strong>Pollutant Analysis:</strong> Understanding molecular polarity helps in designing materials to capture specific pollutants.</li>
+                        <li><strong>Water Treatment:</strong> Knowledge of polar molecules helps in designing effective filtration systems.</li>
+                    </ul>
+
+                    <div class="example-image">
+                        <!-- IMAGE: Environmental Applications -->
+                        <img src="environmental-applications.jpg" alt="Environmental applications of chemistry in pollution control and water treatment" 
+                             onerror="this.onerror=null; this.src='https://via.placeholder.com/800x300/e74c3c/ecf0f1?text=Environmental+Applications';"
+                             style="width: 100%; border-radius: 8px; margin: 20px 0;">
+                        <div class="image-caption">Figure 2.18: Environmental applications where chemical principles are used for pollution control and sustainable technologies.</div>
+                    </div>
+
+                    <div class="chapter-summary">
+                        <h3>Chapter 2 Summary</h3>
+                        <p>This chapter covered important chemical concepts with practical applications:</p>
+                        <ul>
+                            <li><strong>Percent Yield and Theoretical Yield:</strong> Calculating reaction efficiency and understanding economic implications in chemical production.</li>
+                            <li><strong>Chemical Bonds:</strong> Ionic bonds (electron transfer) and covalent bonds (electron sharing).</li>
+                            <li><strong>Electronegativity:</strong> Measures an atom's ability to attract electrons, determining bond type and polarity.</li>
+                            <li><strong>Bond Polarity:</strong> Polar covalent bonds (unequal sharing) vs. nonpolar covalent bonds (equal sharing).</li>
+                            <li><strong>Molecular Geometry:</strong> Using VSEPR theory to predict molecular shapes (linear, bent, trigonal planar, tetrahedral, trigonal pyramidal).</li>
+                            <li><strong>Molecular Polarity:</strong> Determined by both bond polarity and molecular symmetry.</li>
+                            <li><strong>Practical Applications:</strong> Pharmaceutical production, materials science, and environmental technology.</li>
+                        </ul>
+                    </div>
+
+                    <div class="practice-problems">
+                        <h3>Additional Practice Problems</h3>
+                        <div class="problem">
+                            <p><strong>Problem 1:</strong> In the synthesis of aspirin, the balanced equation is: C₇H₆O₃ + C₄H₆O₃ → C₉H₈O₄ + C₂H₄O₂. If you start with 10.0 g of salicylic acid (C₇H₆O₃) and obtain 10.5 g of aspirin (C₉H₈O₄), what is the percent
+                                yield? (Molar masses: C₇H₆O₃ = 138 g/mol, C₉H₈O₄ = 180 g/mol)</p>
+                        </div>
+                        <div class="problem">
+                            <p><strong>Problem 2:</strong> Determine if the following molecules are polar or nonpolar and explain why: (a) BeCl₂, (b) SF₆, (c) CH₂O (formaldehyde).</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Chapter Navigation -->
+                <div class="chapter-navigation">
+                    <div class="nav-info">
+                        <span>Chapter 2 of 3</span>
+                        <span id="currentSection">Section 1</span>
+                    </div>
+                    <div class="nav-buttons">
+                        <a href="chapter1.html" class="btn-secondary">← Previous Chapter</button>
+                        <button class="btn-primary" id="markComplete">✓ Mark Chapter Complete</button>
+                        <a href="chapter3.html" class="btn-primary">Next Chapter →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page Navigation -->
+            <div class="page-nav">
+                <div class="page-info">
+                    Section <span id="currentSectionNumber">1</span> of <span id="totalSections">4</span>
+                </div>
+                <div class="page-buttons">
+                    <button class="page-btn" id="prevSection">← Prev</button>
+                    <button class="page-btn" id="nextSection">Next →</button>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="app-footer">
+            <div class="footer-content">
+                <div class="footer-left">
+                    <span id="lastRead">Reading Chapter 2</span>
+                </div>
+                <div class="footer-center">
+                    <button class="theme-toggle" id="themeToggle">🌙 Dark Mode</button>
+                </div>
+                <div class="footer-right">
+                    <span id="currentTime">Loading...</span>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Progress Toast -->
+        <div class="progress-toast" id="progressToast">
+            <span id="toastMessage">Progress saved</span>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="app.js"></script>
+    
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if (window.MathJax) {
+                MathJax.typesetPromise();
+            }
+            
+            window.addEventListener('resize', function() {
+                if (window.MathJax) {
+                    MathJax.typesetPromise();
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
